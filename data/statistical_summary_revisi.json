@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T19:38:34.543549+00:00",
+  "generated": "2026-12-12T19:39:55.658051+00:00",
   "dataset": "C:\\Users\\ThinkPad\\Desktop\\Jurnal_OSPF_EIGRP\\revisi_simulasi\\data\\all_runs.csv",
   "n_trials": 40,
   "scales": [
@@ -2399,7 +2399,7 @@
       "statement": "Waktu konvergensi awal OSPF dan EIGRP berbeda",
       "metric": "convergence_time_s",
       "decision": "Didukung Sebagian",
-      "rationale": "5/8 perbandingan signifikan setelah Holm-Bonferroni",
+      "rationale": "5/8 perbandingan mendukung (0 deterministik SD=0, 5 signifikan Holm-Bonferroni)",
       "family": [
         {
           "group_a": {
@@ -2830,8 +2830,8 @@
     "H2": {
       "statement": "EIGRP memulihkan kegagalan tautan lebih cepat daripada OSPF",
       "metric": "failover_recovery_s",
-      "decision": "Didukung Sebagian",
-      "rationale": "4/8 perbandingan signifikan setelah Holm-Bonferroni",
+      "decision": "Didukung",
+      "rationale": "8/8 perbandingan mendukung (4 deterministik SD=0, 4 signifikan Holm-Bonferroni)",
       "family": [
         {
           "group_a": {
@@ -3587,7 +3587,7 @@
       "statement": "RTT berubah setelah failover dan berbeda antarprotokol",
       "metric": "rtt_delta_ms",
       "decision": "Ditolak",
-      "rationale": "tidak ada perbandingan yang signifikan setelah koreksi Holm-Bonferroni",
+      "rationale": "tidak ada perbandingan yang mendukung setelah koreksi Holm-Bonferroni",
       "family": [
         {
           "group_a": {

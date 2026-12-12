@@ -142,25 +142,28 @@ def compare(a_rows, b_rows, key):
 
 
 def verdict(family):
-    """Putusan hipotesis dari keluarga uji: Didukung / Ditolak / Didukung Sebagian."""
-    sig = [f for f in family if f.get("p") is not None and f.get("p_adj") is not None and f["p_adj"] < 0.05]
-    det = [f for f in family if f.get("deterministic")]
+    """Putusan hipotesis: sel deterministik berselisih nol dihitung sebagai bukti
+    deskriptif, sel stokastik memakai p Holm-Bonferroni."""
+    def supported(f):
+        if f.get("deterministic"):
+            return abs(f["delta_mean"]) > 0          # varians nol + selisih nol = tidak ada efek
+        return f.get("p_adj") is not None and f["p_adj"] < 0.05
+
     if not family:
         return "Tidak dapat dievaluasi", "tidak ada data"
-    if len(sig) == len(family):
-        return "Didukung", f"{len(sig)}/{len(family)} perbandingan signifikan setelah Holm-Bonferroni"
-    if sig:
-        return "Didukung Sebagian", f"{len(sig)}/{len(family)} perbandingan signifikan setelah Holm-Bonferroni"
-    if det and len(det) == len(family):
-        nonzero = [f for f in family if abs(f["delta_mean"]) > 0]
-        if not nonzero:
-            return ("Ditolak (deterministik)",
-                    "seluruh sel varians nol dan selisih rata-rata nol: tidak ada perbedaan terukur")
-        same_dir = len({1 if f["delta_mean"] > 0 else -1 for f in nonzero}) == 1
-        return ("Didukung (deterministik)",
-                "seluruh sel varians nol; selisih rata-rata konsisten " +
-                ("searah" if same_dir else "tidak searah") + ", dilaporkan deskriptif")
-    return "Ditolak", "tidak ada perbandingan yang signifikan setelah koreksi Holm-Bonferroni"
+    sup = [f for f in family if supported(f)]
+    det_sup = [f for f in sup if f.get("deterministic")]
+    stoch_sup = [f for f in sup if not f.get("deterministic")]
+    if any(f["deterministic"] and abs(f["delta_mean"]) == 0 for f in family) and not det_sup and not stoch_sup:
+        return ("Ditolak (deterministik)",
+                "seluruh sel varians nol dan selisih rata-rata nol: tidak ada perbedaan terukur")
+    why = (f"{len(sup)}/{len(family)} perbandingan mendukung "
+           f"({len(det_sup)} deterministik SD=0, {len(stoch_sup)} signifikan Holm-Bonferroni)")
+    if len(sup) == len(family):
+        return "Didukung", why
+    if sup:
+        return "Didukung Sebagian", why
+    return "Ditolak", "tidak ada perbandingan yang mendukung setelah koreksi Holm-Bonferroni"
 
 
 def main():

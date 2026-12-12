@@ -1,6 +1,6 @@
 # Ringkasan Statistik Revisi Fase A
 
-- Dibuat: 2026-12-12T19:38:34.543549+00:00
+- Dibuat: 2026-12-12T19:39:55.658051+00:00
 - Trial valid: 40
 - Skala: 4R, 8R, 12R, 16R
 - Kondisi timer: default, matched
@@ -32,10 +32,10 @@
 
 | H | Pernyataan | Putusan | Dasar |
 |---|---|---|---|
-| **H1** | Waktu konvergensi awal OSPF dan EIGRP berbeda | **Didukung Sebagian** | 5/8 perbandingan signifikan setelah Holm-Bonferroni |
-| **H2** | EIGRP memulihkan kegagalan tautan lebih cepat daripada OSPF | **Didukung Sebagian** | 4/8 perbandingan signifikan setelah Holm-Bonferroni |
+| **H1** | Waktu konvergensi awal OSPF dan EIGRP berbeda | **Didukung Sebagian** | 5/8 perbandingan mendukung (0 deterministik SD=0, 5 signifikan Holm-Bonferroni) |
+| **H2** | EIGRP memulihkan kegagalan tautan lebih cepat daripada OSPF | **Didukung** | 8/8 perbandingan mendukung (4 deterministik SD=0, 4 signifikan Holm-Bonferroni) |
 | **H3** | Packet loss OSPF dan EIGRP berbeda selama failover | **Ditolak (deterministik)** | seluruh sel varians nol dan selisih rata-rata nol: tidak ada perbedaan terukur |
-| **H4** | RTT berubah setelah failover dan berbeda antarprotokol | **Ditolak** | tidak ada perbandingan yang signifikan setelah koreksi Holm-Bonferroni |
+| **H4** | RTT berubah setelah failover dan berbeda antarprotokol | **Ditolak** | tidak ada perbandingan yang mendukung setelah koreksi Holm-Bonferroni |
 
 ### Rincian uji per hipotesis
 
