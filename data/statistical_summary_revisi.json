@@ -1,0 +1,5429 @@
+{
+  "generated": "2026-12-12T19:38:34.543549+00:00",
+  "dataset": "C:\\Users\\ThinkPad\\Desktop\\Jurnal_OSPF_EIGRP\\revisi_simulasi\\data\\all_runs.csv",
+  "n_trials": 40,
+  "scales": [
+    4,
+    8,
+    12,
+    16
+  ],
+  "protocols": [
+    "EIGRP",
+    "OSPF"
+  ],
+  "timer_modes": [
+    "default",
+    "matched"
+  ],
+  "descriptive": {
+    "EIGRP-4R-default": {
+      "protocol": "EIGRP",
+      "scale_routers": 4,
+      "timer_mode": "default",
+      "n_trials": 2,
+      "run_order": [
+        "34",
+        "35"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 2,
+          "mean": 11.4,
+          "sd": 2.12,
+          "median": 11.4,
+          "min": 9.9,
+          "max": 12.9,
+          "q1": 10.65,
+          "q3": 12.15,
+          "iqr": 1.5,
+          "deterministic": false,
+          "values": [
+            9.9,
+            12.9
+          ]
+        },
+        "convergence_time_s": {
+          "n": 2,
+          "mean": 11.8,
+          "sd": 2.12,
+          "median": 11.8,
+          "min": 10.3,
+          "max": 13.3,
+          "q1": 11.05,
+          "q3": 12.55,
+          "iqr": 1.5,
+          "deterministic": false,
+          "values": [
+            10.3,
+            13.3
+          ]
+        },
+        "t_init_s": {
+          "n": 2,
+          "mean": 26.45,
+          "sd": 18.03,
+          "median": 26.45,
+          "min": 13.7,
+          "max": 39.2,
+          "q1": 20.07,
+          "q3": 32.83,
+          "iqr": 12.75,
+          "deterministic": false,
+          "values": [
+            39.2,
+            13.7
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 2,
+          "mean": 0.6,
+          "sd": 0.0,
+          "median": 0.6,
+          "min": 0.6,
+          "max": 0.6,
+          "q1": 0.6,
+          "q3": 0.6,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            0.6,
+            0.6
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 2,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 2,
+          "mean": 12.45,
+          "sd": 0.78,
+          "median": 12.45,
+          "min": 11.9,
+          "max": 13.0,
+          "q1": 12.18,
+          "q3": 12.72,
+          "iqr": 0.55,
+          "deterministic": false,
+          "values": [
+            11.9,
+            13.0
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 2,
+          "mean": 29.5,
+          "sd": 4.75,
+          "median": 29.5,
+          "min": 26.14,
+          "max": 32.86,
+          "q1": 27.82,
+          "q3": 31.18,
+          "iqr": 3.36,
+          "deterministic": false,
+          "values": [
+            26.14,
+            32.86
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 2,
+        "mean": 17.05,
+        "sd": 3.97,
+        "median": 17.05,
+        "min": 14.24,
+        "max": 19.86,
+        "q1": 15.64,
+        "q3": 18.45,
+        "iqr": 2.81,
+        "deterministic": false,
+        "values": [
+          14.24,
+          19.86
+        ]
+      },
+      "rtt_delta_up": 2,
+      "failover_mechanism": [
+        "Active/DUAL"
+      ]
+    },
+    "EIGRP-8R-default": {
+      "protocol": "EIGRP",
+      "scale_routers": 8,
+      "timer_mode": "default",
+      "n_trials": 2,
+      "run_order": [
+        "8",
+        "9"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 2,
+          "mean": 12.95,
+          "sd": 0.07,
+          "median": 12.95,
+          "min": 12.9,
+          "max": 13.0,
+          "q1": 12.93,
+          "q3": 12.97,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            13.0,
+            12.9
+          ]
+        },
+        "convergence_time_s": {
+          "n": 2,
+          "mean": 13.35,
+          "sd": 0.07,
+          "median": 13.35,
+          "min": 13.3,
+          "max": 13.4,
+          "q1": 13.33,
+          "q3": 13.38,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            13.4,
+            13.3
+          ]
+        },
+        "t_init_s": {
+          "n": 2,
+          "mean": 25.5,
+          "sd": 16.69,
+          "median": 25.5,
+          "min": 13.7,
+          "max": 37.3,
+          "q1": 19.6,
+          "q3": 31.4,
+          "iqr": 11.8,
+          "deterministic": false,
+          "values": [
+            37.3,
+            13.7
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 2,
+          "mean": 0.6,
+          "sd": 0.0,
+          "median": 0.6,
+          "min": 0.6,
+          "max": 0.6,
+          "q1": 0.6,
+          "q3": 0.6,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            0.6,
+            0.6
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 2,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 2,
+          "mean": 26.65,
+          "sd": 0.92,
+          "median": 26.65,
+          "min": 26.0,
+          "max": 27.3,
+          "q1": 26.32,
+          "q3": 26.98,
+          "iqr": 0.65,
+          "deterministic": false,
+          "values": [
+            27.3,
+            26.0
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 2,
+          "mean": 41.14,
+          "sd": 4.24,
+          "median": 41.14,
+          "min": 38.14,
+          "max": 44.14,
+          "q1": 39.64,
+          "q3": 42.64,
+          "iqr": 3.0,
+          "deterministic": false,
+          "values": [
+            38.14,
+            44.14
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 2,
+        "mean": 14.49,
+        "sd": 5.16,
+        "median": 14.49,
+        "min": 10.84,
+        "max": 18.14,
+        "q1": 12.66,
+        "q3": 16.32,
+        "iqr": 3.65,
+        "deterministic": false,
+        "values": [
+          10.84,
+          18.14
+        ]
+      },
+      "rtt_delta_up": 2,
+      "failover_mechanism": [
+        "Active/DUAL"
+      ]
+    },
+    "EIGRP-12R-default": {
+      "protocol": "EIGRP",
+      "scale_routers": 12,
+      "timer_mode": "default",
+      "n_trials": 2,
+      "run_order": [
+        "10",
+        "11"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 2,
+          "mean": 12.95,
+          "sd": 0.07,
+          "median": 12.95,
+          "min": 12.9,
+          "max": 13.0,
+          "q1": 12.93,
+          "q3": 12.97,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            13.0,
+            12.9
+          ]
+        },
+        "convergence_time_s": {
+          "n": 2,
+          "mean": 13.35,
+          "sd": 0.07,
+          "median": 13.35,
+          "min": 13.3,
+          "max": 13.4,
+          "q1": 13.33,
+          "q3": 13.38,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            13.4,
+            13.3
+          ]
+        },
+        "t_init_s": {
+          "n": 2,
+          "mean": 24.8,
+          "sd": 15.7,
+          "median": 24.8,
+          "min": 13.7,
+          "max": 35.9,
+          "q1": 19.25,
+          "q3": 30.35,
+          "iqr": 11.1,
+          "deterministic": false,
+          "values": [
+            35.9,
+            13.7
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 2,
+          "mean": 0.6,
+          "sd": 0.0,
+          "median": 0.6,
+          "min": 0.6,
+          "max": 0.6,
+          "q1": 0.6,
+          "q3": 0.6,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            0.6,
+            0.6
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 2,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 2,
+          "mean": 46.05,
+          "sd": 1.2,
+          "median": 46.05,
+          "min": 45.2,
+          "max": 46.9,
+          "q1": 45.62,
+          "q3": 46.48,
+          "iqr": 0.85,
+          "deterministic": false,
+          "values": [
+            46.9,
+            45.2
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 2,
+          "mean": 53.14,
+          "sd": 7.28,
+          "median": 53.14,
+          "min": 48.0,
+          "max": 58.29,
+          "q1": 50.57,
+          "q3": 55.72,
+          "iqr": 5.15,
+          "deterministic": false,
+          "values": [
+            58.29,
+            48.0
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 2,
+        "mean": 7.1,
+        "sd": 6.07,
+        "median": 7.1,
+        "min": 2.8,
+        "max": 11.39,
+        "q1": 4.95,
+        "q3": 9.24,
+        "iqr": 4.29,
+        "deterministic": false,
+        "values": [
+          11.39,
+          2.8
+        ]
+      },
+      "rtt_delta_up": 2,
+      "failover_mechanism": [
+        "Active/DUAL"
+      ]
+    },
+    "EIGRP-16R-default": {
+      "protocol": "EIGRP",
+      "scale_routers": 16,
+      "timer_mode": "default",
+      "n_trials": 2,
+      "run_order": [
+        "3",
+        "4"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 2,
+          "mean": 14.45,
+          "sd": 0.07,
+          "median": 14.45,
+          "min": 14.4,
+          "max": 14.5,
+          "q1": 14.43,
+          "q3": 14.47,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            14.4,
+            14.5
+          ]
+        },
+        "convergence_time_s": {
+          "n": 2,
+          "mean": 14.85,
+          "sd": 0.07,
+          "median": 14.85,
+          "min": 14.8,
+          "max": 14.9,
+          "q1": 14.83,
+          "q3": 14.88,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            14.8,
+            14.9
+          ]
+        },
+        "t_init_s": {
+          "n": 2,
+          "mean": 29.05,
+          "sd": 19.45,
+          "median": 29.05,
+          "min": 15.3,
+          "max": 42.8,
+          "q1": 22.18,
+          "q3": 35.92,
+          "iqr": 13.75,
+          "deterministic": false,
+          "values": [
+            42.8,
+            15.3
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 2,
+          "mean": 0.6,
+          "sd": 0.0,
+          "median": 0.6,
+          "min": 0.6,
+          "max": 0.6,
+          "q1": 0.6,
+          "q3": 0.6,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            0.6,
+            0.6
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 2,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 2,
+          "mean": 58.15,
+          "sd": 4.17,
+          "median": 58.15,
+          "min": 55.2,
+          "max": 61.1,
+          "q1": 56.68,
+          "q3": 59.62,
+          "iqr": 2.95,
+          "deterministic": false,
+          "values": [
+            61.1,
+            55.2
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 2,
+          "mean": 46.58,
+          "sd": 3.22,
+          "median": 46.58,
+          "min": 44.3,
+          "max": 48.86,
+          "q1": 45.44,
+          "q3": 47.72,
+          "iqr": 2.28,
+          "deterministic": false,
+          "values": [
+            48.86,
+            44.3
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 2,
+        "mean": -11.57,
+        "sd": 0.95,
+        "median": -11.57,
+        "min": -12.24,
+        "max": -10.9,
+        "q1": -11.91,
+        "q3": -11.23,
+        "iqr": 0.67,
+        "deterministic": false,
+        "values": [
+          -12.24,
+          -10.9
+        ]
+      },
+      "rtt_delta_up": 0,
+      "failover_mechanism": [
+        "Active/DUAL"
+      ]
+    },
+    "OSPF-4R-default": {
+      "protocol": "OSPF",
+      "scale_routers": 4,
+      "timer_mode": "default",
+      "n_trials": 2,
+      "run_order": [
+        "1",
+        "2"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 2,
+          "mean": 11.4,
+          "sd": 0.0,
+          "median": 11.4,
+          "min": 11.4,
+          "max": 11.4,
+          "q1": 11.4,
+          "q3": 11.4,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            11.4,
+            11.4
+          ]
+        },
+        "convergence_time_s": {
+          "n": 2,
+          "mean": 23.6,
+          "sd": 3.82,
+          "median": 23.6,
+          "min": 20.9,
+          "max": 26.3,
+          "q1": 22.25,
+          "q3": 24.95,
+          "iqr": 2.7,
+          "deterministic": false,
+          "values": [
+            26.3,
+            20.9
+          ]
+        },
+        "t_init_s": {
+          "n": 2,
+          "mean": 29.75,
+          "sd": 11.95,
+          "median": 29.75,
+          "min": 21.3,
+          "max": 38.2,
+          "q1": 25.53,
+          "q3": 33.98,
+          "iqr": 8.45,
+          "deterministic": false,
+          "values": [
+            38.2,
+            21.3
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 2,
+          "mean": 6.5,
+          "sd": 0.28,
+          "median": 6.5,
+          "min": 6.3,
+          "max": 6.7,
+          "q1": 6.4,
+          "q3": 6.6,
+          "iqr": 0.2,
+          "deterministic": false,
+          "values": [
+            6.7,
+            6.3
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 2,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 2,
+          "mean": 13.4,
+          "sd": 1.13,
+          "median": 13.4,
+          "min": 12.6,
+          "max": 14.2,
+          "q1": 13.0,
+          "q3": 13.8,
+          "iqr": 0.8,
+          "deterministic": false,
+          "values": [
+            14.2,
+            12.6
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 2,
+          "mean": 32.5,
+          "sd": 1.32,
+          "median": 32.5,
+          "min": 31.57,
+          "max": 33.43,
+          "q1": 32.03,
+          "q3": 32.97,
+          "iqr": 0.93,
+          "deterministic": false,
+          "values": [
+            31.57,
+            33.43
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 2,
+        "mean": 19.1,
+        "sd": 2.45,
+        "median": 19.1,
+        "min": 17.37,
+        "max": 20.83,
+        "q1": 18.23,
+        "q3": 19.96,
+        "iqr": 1.73,
+        "deterministic": false,
+        "values": [
+          17.37,
+          20.83
+        ]
+      },
+      "rtt_delta_up": 2,
+      "failover_mechanism": [
+        "SPF"
+      ]
+    },
+    "OSPF-8R-default": {
+      "protocol": "OSPF",
+      "scale_routers": 8,
+      "timer_mode": "default",
+      "n_trials": 2,
+      "run_order": [
+        "24",
+        "25"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 2,
+          "mean": 11.4,
+          "sd": 0.0,
+          "median": 11.4,
+          "min": 11.4,
+          "max": 11.4,
+          "q1": 11.4,
+          "q3": 11.4,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            11.4,
+            11.4
+          ]
+        },
+        "convergence_time_s": {
+          "n": 2,
+          "mean": 31.75,
+          "sd": 0.07,
+          "median": 31.75,
+          "min": 31.7,
+          "max": 31.8,
+          "q1": 31.73,
+          "q3": 31.77,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            31.7,
+            31.8
+          ]
+        },
+        "t_init_s": {
+          "n": 2,
+          "mean": 34.95,
+          "sd": 3.89,
+          "median": 34.95,
+          "min": 32.2,
+          "max": 37.7,
+          "q1": 33.58,
+          "q3": 36.33,
+          "iqr": 2.75,
+          "deterministic": false,
+          "values": [
+            37.7,
+            32.2
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 2,
+          "mean": 6.7,
+          "sd": 0.0,
+          "median": 6.7,
+          "min": 6.7,
+          "max": 6.7,
+          "q1": 6.7,
+          "q3": 6.7,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            6.7,
+            6.7
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 2,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 2,
+          "mean": 25.2,
+          "sd": 2.83,
+          "median": 25.2,
+          "min": 23.2,
+          "max": 27.2,
+          "q1": 24.2,
+          "q3": 26.2,
+          "iqr": 2.0,
+          "deterministic": false,
+          "values": [
+            27.2,
+            23.2
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 2,
+          "mean": 42.72,
+          "sd": 1.01,
+          "median": 42.72,
+          "min": 42.0,
+          "max": 43.43,
+          "q1": 42.36,
+          "q3": 43.07,
+          "iqr": 0.71,
+          "deterministic": false,
+          "values": [
+            42.0,
+            43.43
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 2,
+        "mean": 17.52,
+        "sd": 3.84,
+        "median": 17.52,
+        "min": 14.8,
+        "max": 20.23,
+        "q1": 16.16,
+        "q3": 18.87,
+        "iqr": 2.72,
+        "deterministic": false,
+        "values": [
+          14.8,
+          20.23
+        ]
+      },
+      "rtt_delta_up": 2,
+      "failover_mechanism": [
+        "SPF"
+      ]
+    },
+    "OSPF-12R-default": {
+      "protocol": "OSPF",
+      "scale_routers": 12,
+      "timer_mode": "default",
+      "n_trials": 2,
+      "run_order": [
+        "26",
+        "27"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 2,
+          "mean": 11.4,
+          "sd": 0.0,
+          "median": 11.4,
+          "min": 11.4,
+          "max": 11.4,
+          "q1": 11.4,
+          "q3": 11.4,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            11.4,
+            11.4
+          ]
+        },
+        "convergence_time_s": {
+          "n": 2,
+          "mean": 40.8,
+          "sd": 3.82,
+          "median": 40.8,
+          "min": 38.1,
+          "max": 43.5,
+          "q1": 39.45,
+          "q3": 42.15,
+          "iqr": 2.7,
+          "deterministic": false,
+          "values": [
+            38.1,
+            43.5
+          ]
+        },
+        "t_init_s": {
+          "n": 2,
+          "mean": 44.2,
+          "sd": 0.42,
+          "median": 44.2,
+          "min": 43.9,
+          "max": 44.5,
+          "q1": 44.05,
+          "q3": 44.35,
+          "iqr": 0.3,
+          "deterministic": false,
+          "values": [
+            44.5,
+            43.9
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 2,
+          "mean": 6.7,
+          "sd": 0.0,
+          "median": 6.7,
+          "min": 6.7,
+          "max": 6.7,
+          "q1": 6.7,
+          "q3": 6.7,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            6.7,
+            6.7
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 2,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 2,
+          "mean": 38.8,
+          "sd": 6.36,
+          "median": 38.8,
+          "min": 34.3,
+          "max": 43.3,
+          "q1": 36.55,
+          "q3": 41.05,
+          "iqr": 4.5,
+          "deterministic": false,
+          "values": [
+            43.3,
+            34.3
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 2,
+          "mean": 49.36,
+          "sd": 6.57,
+          "median": 49.36,
+          "min": 44.71,
+          "max": 54.0,
+          "q1": 47.03,
+          "q3": 51.68,
+          "iqr": 4.65,
+          "deterministic": false,
+          "values": [
+            44.71,
+            54.0
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 2,
+        "mean": 10.55,
+        "sd": 12.93,
+        "median": 10.55,
+        "min": 1.41,
+        "max": 19.7,
+        "q1": 5.98,
+        "q3": 15.13,
+        "iqr": 9.14,
+        "deterministic": false,
+        "values": [
+          1.41,
+          19.7
+        ]
+      },
+      "rtt_delta_up": 2,
+      "failover_mechanism": [
+        "SPF"
+      ]
+    },
+    "OSPF-16R-default": {
+      "protocol": "OSPF",
+      "scale_routers": 16,
+      "timer_mode": "default",
+      "n_trials": 2,
+      "run_order": [
+        "39",
+        "40"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 2,
+          "mean": 12.25,
+          "sd": 1.06,
+          "median": 12.25,
+          "min": 11.5,
+          "max": 13.0,
+          "q1": 11.88,
+          "q3": 12.62,
+          "iqr": 0.75,
+          "deterministic": false,
+          "values": [
+            13.0,
+            11.5
+          ]
+        },
+        "convergence_time_s": {
+          "n": 2,
+          "mean": 42.55,
+          "sd": 4.03,
+          "median": 42.55,
+          "min": 39.7,
+          "max": 45.4,
+          "q1": 41.12,
+          "q3": 43.98,
+          "iqr": 2.85,
+          "deterministic": false,
+          "values": [
+            39.7,
+            45.4
+          ]
+        },
+        "t_init_s": {
+          "n": 2,
+          "mean": 46.0,
+          "sd": 0.28,
+          "median": 46.0,
+          "min": 45.8,
+          "max": 46.2,
+          "q1": 45.9,
+          "q3": 46.1,
+          "iqr": 0.2,
+          "deterministic": false,
+          "values": [
+            46.2,
+            45.8
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 2,
+          "mean": 7.1,
+          "sd": 0.0,
+          "median": 7.1,
+          "min": 7.1,
+          "max": 7.1,
+          "q1": 7.1,
+          "q3": 7.1,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            7.1,
+            7.1
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 2,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 2,
+          "mean": 54.25,
+          "sd": 7.0,
+          "median": 54.25,
+          "min": 49.3,
+          "max": 59.2,
+          "q1": 51.77,
+          "q3": 56.73,
+          "iqr": 4.95,
+          "deterministic": false,
+          "values": [
+            59.2,
+            49.3
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 2,
+          "mean": 43.14,
+          "sd": 2.62,
+          "median": 43.14,
+          "min": 41.29,
+          "max": 45.0,
+          "q1": 42.22,
+          "q3": 44.07,
+          "iqr": 1.85,
+          "deterministic": false,
+          "values": [
+            45.0,
+            41.29
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 2,
+        "mean": -11.11,
+        "sd": 4.38,
+        "median": -11.11,
+        "min": -14.2,
+        "max": -8.01,
+        "q1": -12.65,
+        "q3": -9.56,
+        "iqr": 3.1,
+        "deterministic": false,
+        "values": [
+          -14.2,
+          -8.01
+        ]
+      },
+      "rtt_delta_up": 0,
+      "failover_mechanism": [
+        "SPF"
+      ]
+    },
+    "EIGRP-4R-matched": {
+      "protocol": "EIGRP",
+      "scale_routers": 4,
+      "timer_mode": "matched",
+      "n_trials": 3,
+      "run_order": [
+        "18",
+        "19",
+        "20"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 3,
+          "mean": 11.4,
+          "sd": 1.5,
+          "median": 11.4,
+          "min": 9.9,
+          "max": 12.9,
+          "q1": 10.65,
+          "q3": 12.15,
+          "iqr": 1.5,
+          "deterministic": false,
+          "values": [
+            9.9,
+            11.4,
+            12.9
+          ]
+        },
+        "convergence_time_s": {
+          "n": 3,
+          "mean": 11.8,
+          "sd": 1.5,
+          "median": 11.8,
+          "min": 10.3,
+          "max": 13.3,
+          "q1": 11.05,
+          "q3": 12.55,
+          "iqr": 1.5,
+          "deterministic": false,
+          "values": [
+            10.3,
+            11.8,
+            13.3
+          ]
+        },
+        "t_init_s": {
+          "n": 3,
+          "mean": 21.53,
+          "sd": 14.89,
+          "median": 13.7,
+          "min": 12.2,
+          "max": 38.7,
+          "q1": 12.95,
+          "q3": 26.2,
+          "iqr": 13.25,
+          "deterministic": false,
+          "values": [
+            38.7,
+            12.2,
+            13.7
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 3,
+          "mean": 0.6,
+          "sd": 0.0,
+          "median": 0.6,
+          "min": 0.6,
+          "max": 0.6,
+          "q1": 0.6,
+          "q3": 0.6,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 3,
+          "mean": 12.6,
+          "sd": 0.56,
+          "median": 12.7,
+          "min": 12.0,
+          "max": 13.1,
+          "q1": 12.35,
+          "q3": 12.9,
+          "iqr": 0.55,
+          "deterministic": false,
+          "values": [
+            12.0,
+            13.1,
+            12.7
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 3,
+          "mean": 29.38,
+          "sd": 3.18,
+          "median": 31.14,
+          "min": 25.71,
+          "max": 31.29,
+          "q1": 28.43,
+          "q3": 31.21,
+          "iqr": 2.79,
+          "deterministic": false,
+          "values": [
+            25.71,
+            31.14,
+            31.29
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 3,
+        "mean": 16.78,
+        "sd": 2.67,
+        "median": 18.04,
+        "min": 13.71,
+        "max": 18.59,
+        "q1": 15.88,
+        "q3": 18.31,
+        "iqr": 2.44,
+        "deterministic": false,
+        "values": [
+          13.71,
+          18.04,
+          18.59
+        ]
+      },
+      "rtt_delta_up": 3,
+      "failover_mechanism": [
+        "Active/DUAL"
+      ]
+    },
+    "EIGRP-8R-matched": {
+      "protocol": "EIGRP",
+      "scale_routers": 8,
+      "timer_mode": "matched",
+      "n_trials": 3,
+      "run_order": [
+        "28",
+        "29",
+        "30"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 3,
+          "mean": 12.93,
+          "sd": 0.06,
+          "median": 12.9,
+          "min": 12.9,
+          "max": 13.0,
+          "q1": 12.9,
+          "q3": 12.95,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            12.9,
+            12.9,
+            13.0
+          ]
+        },
+        "convergence_time_s": {
+          "n": 3,
+          "mean": 13.33,
+          "sd": 0.06,
+          "median": 13.3,
+          "min": 13.3,
+          "max": 13.4,
+          "q1": 13.3,
+          "q3": 13.35,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            13.3,
+            13.3,
+            13.4
+          ]
+        },
+        "t_init_s": {
+          "n": 3,
+          "mean": 21.73,
+          "sd": 13.83,
+          "median": 13.8,
+          "min": 13.7,
+          "max": 37.7,
+          "q1": 13.75,
+          "q3": 25.75,
+          "iqr": 12.0,
+          "deterministic": false,
+          "values": [
+            37.7,
+            13.7,
+            13.8
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 3,
+          "mean": 0.6,
+          "sd": 0.0,
+          "median": 0.6,
+          "min": 0.6,
+          "max": 0.6,
+          "q1": 0.6,
+          "q3": 0.6,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 3,
+          "mean": 23.27,
+          "sd": 3.67,
+          "median": 21.3,
+          "min": 21.0,
+          "max": 27.5,
+          "q1": 21.15,
+          "q3": 24.4,
+          "iqr": 3.25,
+          "deterministic": false,
+          "values": [
+            21.3,
+            27.5,
+            21.0
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 3,
+          "mean": 40.95,
+          "sd": 6.14,
+          "median": 44.43,
+          "min": 33.86,
+          "max": 44.57,
+          "q1": 39.14,
+          "q3": 44.5,
+          "iqr": 5.36,
+          "deterministic": false,
+          "values": [
+            33.86,
+            44.43,
+            44.57
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 3,
+        "mean": 17.69,
+        "sd": 5.54,
+        "median": 16.93,
+        "min": 12.56,
+        "max": 23.57,
+        "q1": 14.75,
+        "q3": 20.25,
+        "iqr": 5.5,
+        "deterministic": false,
+        "values": [
+          12.56,
+          16.93,
+          23.57
+        ]
+      },
+      "rtt_delta_up": 3,
+      "failover_mechanism": [
+        "Active/DUAL"
+      ]
+    },
+    "EIGRP-12R-matched": {
+      "protocol": "EIGRP",
+      "scale_routers": 12,
+      "timer_mode": "matched",
+      "n_trials": 3,
+      "run_order": [
+        "12",
+        "13",
+        "14"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 3,
+          "mean": 12.93,
+          "sd": 0.06,
+          "median": 12.9,
+          "min": 12.9,
+          "max": 13.0,
+          "q1": 12.9,
+          "q3": 12.95,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            13.0,
+            12.9,
+            12.9
+          ]
+        },
+        "convergence_time_s": {
+          "n": 3,
+          "mean": 13.37,
+          "sd": 0.06,
+          "median": 13.4,
+          "min": 13.3,
+          "max": 13.4,
+          "q1": 13.35,
+          "q3": 13.4,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            13.4,
+            13.3,
+            13.4
+          ]
+        },
+        "t_init_s": {
+          "n": 3,
+          "mean": 21.43,
+          "sd": 13.31,
+          "median": 13.8,
+          "min": 13.7,
+          "max": 36.8,
+          "q1": 13.75,
+          "q3": 25.3,
+          "iqr": 11.55,
+          "deterministic": false,
+          "values": [
+            36.8,
+            13.7,
+            13.8
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 3,
+          "mean": 0.6,
+          "sd": 0.0,
+          "median": 0.6,
+          "min": 0.6,
+          "max": 0.6,
+          "q1": 0.6,
+          "q3": 0.6,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 3,
+          "mean": 40.07,
+          "sd": 3.18,
+          "median": 41.8,
+          "min": 36.4,
+          "max": 42.0,
+          "q1": 39.1,
+          "q3": 41.9,
+          "iqr": 2.8,
+          "deterministic": false,
+          "values": [
+            42.0,
+            41.8,
+            36.4
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 3,
+          "mean": 52.1,
+          "sd": 8.88,
+          "median": 48.86,
+          "min": 45.29,
+          "max": 62.14,
+          "q1": 47.08,
+          "q3": 55.5,
+          "iqr": 8.42,
+          "deterministic": false,
+          "values": [
+            48.86,
+            62.14,
+            45.29
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 3,
+        "mean": 12.03,
+        "sd": 7.27,
+        "median": 8.89,
+        "min": 6.86,
+        "max": 20.34,
+        "q1": 7.88,
+        "q3": 14.62,
+        "iqr": 6.74,
+        "deterministic": false,
+        "values": [
+          6.86,
+          20.34,
+          8.89
+        ]
+      },
+      "rtt_delta_up": 3,
+      "failover_mechanism": [
+        "Active/DUAL"
+      ]
+    },
+    "EIGRP-16R-matched": {
+      "protocol": "EIGRP",
+      "scale_routers": 16,
+      "timer_mode": "matched",
+      "n_trials": 3,
+      "run_order": [
+        "31",
+        "32",
+        "33"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 3,
+          "mean": 14.47,
+          "sd": 0.06,
+          "median": 14.5,
+          "min": 14.4,
+          "max": 14.5,
+          "q1": 14.45,
+          "q3": 14.5,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            14.5,
+            14.4,
+            14.5
+          ]
+        },
+        "convergence_time_s": {
+          "n": 3,
+          "mean": 14.93,
+          "sd": 0.06,
+          "median": 14.9,
+          "min": 14.9,
+          "max": 15.0,
+          "q1": 14.9,
+          "q3": 14.95,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            14.9,
+            14.9,
+            15.0
+          ]
+        },
+        "t_init_s": {
+          "n": 3,
+          "mean": 24.53,
+          "sd": 15.91,
+          "median": 15.4,
+          "min": 15.3,
+          "max": 42.9,
+          "q1": 15.35,
+          "q3": 29.15,
+          "iqr": 13.8,
+          "deterministic": false,
+          "values": [
+            42.9,
+            15.3,
+            15.4
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 3,
+          "mean": 0.6,
+          "sd": 0.0,
+          "median": 0.6,
+          "min": 0.6,
+          "max": 0.6,
+          "q1": 0.6,
+          "q3": 0.6,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 3,
+          "mean": 59.2,
+          "sd": 8.2,
+          "median": 61.5,
+          "min": 50.1,
+          "max": 66.0,
+          "q1": 55.8,
+          "q3": 63.75,
+          "iqr": 7.95,
+          "deterministic": false,
+          "values": [
+            61.5,
+            66.0,
+            50.1
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 3,
+          "mean": 49.0,
+          "sd": 2.51,
+          "median": 50.0,
+          "min": 46.14,
+          "max": 50.86,
+          "q1": 48.07,
+          "q3": 50.43,
+          "iqr": 2.36,
+          "deterministic": false,
+          "values": [
+            46.14,
+            50.86,
+            50.0
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 3,
+        "mean": -10.2,
+        "sd": 8.75,
+        "median": -15.14,
+        "min": -15.36,
+        "max": -0.1,
+        "q1": -15.25,
+        "q3": -7.62,
+        "iqr": 7.63,
+        "deterministic": false,
+        "values": [
+          -15.36,
+          -15.14,
+          -0.1
+        ]
+      },
+      "rtt_delta_up": 0,
+      "failover_mechanism": [
+        "Active/DUAL"
+      ]
+    },
+    "OSPF-4R-matched": {
+      "protocol": "OSPF",
+      "scale_routers": 4,
+      "timer_mode": "matched",
+      "n_trials": 3,
+      "run_order": [
+        "21",
+        "22",
+        "23"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 3,
+          "mean": 11.4,
+          "sd": 0.0,
+          "median": 11.4,
+          "min": 11.4,
+          "max": 11.4,
+          "q1": 11.4,
+          "q3": 11.4,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            11.4,
+            11.4,
+            11.4
+          ]
+        },
+        "convergence_time_s": {
+          "n": 3,
+          "mean": 23.0,
+          "sd": 2.89,
+          "median": 21.8,
+          "min": 20.9,
+          "max": 26.3,
+          "q1": 21.35,
+          "q3": 24.05,
+          "iqr": 2.7,
+          "deterministic": false,
+          "values": [
+            26.3,
+            20.9,
+            21.8
+          ]
+        },
+        "t_init_s": {
+          "n": 3,
+          "mean": 27.4,
+          "sd": 9.8,
+          "median": 22.2,
+          "min": 21.3,
+          "max": 38.7,
+          "q1": 21.75,
+          "q3": 30.45,
+          "iqr": 8.7,
+          "deterministic": false,
+          "values": [
+            38.7,
+            21.3,
+            22.2
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 3,
+          "mean": 6.57,
+          "sd": 0.23,
+          "median": 6.7,
+          "min": 6.3,
+          "max": 6.7,
+          "q1": 6.5,
+          "q3": 6.7,
+          "iqr": 0.2,
+          "deterministic": false,
+          "values": [
+            6.7,
+            6.3,
+            6.7
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 3,
+          "mean": 12.57,
+          "sd": 2.85,
+          "median": 12.4,
+          "min": 9.8,
+          "max": 15.5,
+          "q1": 11.1,
+          "q3": 13.95,
+          "iqr": 2.85,
+          "deterministic": false,
+          "values": [
+            12.4,
+            15.5,
+            9.8
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 3,
+          "mean": 30.09,
+          "sd": 4.91,
+          "median": 32.71,
+          "min": 24.43,
+          "max": 33.14,
+          "q1": 28.57,
+          "q3": 32.92,
+          "iqr": 4.35,
+          "deterministic": false,
+          "values": [
+            32.71,
+            33.14,
+            24.43
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 3,
+        "mean": 17.53,
+        "sd": 2.84,
+        "median": 17.64,
+        "min": 14.63,
+        "max": 20.31,
+        "q1": 16.14,
+        "q3": 18.98,
+        "iqr": 2.84,
+        "deterministic": false,
+        "values": [
+          20.31,
+          17.64,
+          14.63
+        ]
+      },
+      "rtt_delta_up": 3,
+      "failover_mechanism": [
+        "SPF"
+      ]
+    },
+    "OSPF-8R-matched": {
+      "protocol": "OSPF",
+      "scale_routers": 8,
+      "timer_mode": "matched",
+      "n_trials": 3,
+      "run_order": [
+        "5",
+        "6",
+        "7"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 3,
+          "mean": 11.4,
+          "sd": 0.0,
+          "median": 11.4,
+          "min": 11.4,
+          "max": 11.4,
+          "q1": 11.4,
+          "q3": 11.4,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            11.4,
+            11.4,
+            11.4
+          ]
+        },
+        "convergence_time_s": {
+          "n": 3,
+          "mean": 35.97,
+          "sd": 2.95,
+          "median": 37.2,
+          "min": 32.6,
+          "max": 38.1,
+          "q1": 34.9,
+          "q3": 37.65,
+          "iqr": 2.75,
+          "deterministic": false,
+          "values": [
+            32.6,
+            38.1,
+            37.2
+          ]
+        },
+        "t_init_s": {
+          "n": 3,
+          "mean": 38.23,
+          "sd": 0.55,
+          "median": 38.5,
+          "min": 37.6,
+          "max": 38.6,
+          "q1": 38.05,
+          "q3": 38.55,
+          "iqr": 0.5,
+          "deterministic": false,
+          "values": [
+            38.6,
+            38.5,
+            37.6
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 3,
+          "mean": 6.7,
+          "sd": 0.0,
+          "median": 6.7,
+          "min": 6.7,
+          "max": 6.7,
+          "q1": 6.7,
+          "q3": 6.7,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            6.7,
+            6.7,
+            6.7
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 3,
+          "mean": 26.63,
+          "sd": 1.01,
+          "median": 26.5,
+          "min": 25.7,
+          "max": 27.7,
+          "q1": 26.1,
+          "q3": 27.1,
+          "iqr": 1.0,
+          "deterministic": false,
+          "values": [
+            25.7,
+            27.7,
+            26.5
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 3,
+          "mean": 42.34,
+          "sd": 0.5,
+          "median": 42.29,
+          "min": 41.86,
+          "max": 42.86,
+          "q1": 42.08,
+          "q3": 42.58,
+          "iqr": 0.5,
+          "deterministic": false,
+          "values": [
+            41.86,
+            42.29,
+            42.86
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 3,
+        "mean": 15.7,
+        "sd": 0.97,
+        "median": 16.16,
+        "min": 14.59,
+        "max": 16.36,
+        "q1": 15.38,
+        "q3": 16.26,
+        "iqr": 0.88,
+        "deterministic": false,
+        "values": [
+          16.16,
+          14.59,
+          16.36
+        ]
+      },
+      "rtt_delta_up": 3,
+      "failover_mechanism": [
+        "SPF"
+      ]
+    },
+    "OSPF-12R-matched": {
+      "protocol": "OSPF",
+      "scale_routers": 12,
+      "timer_mode": "matched",
+      "n_trials": 3,
+      "run_order": [
+        "15",
+        "16",
+        "17"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 3,
+          "mean": 11.4,
+          "sd": 0.0,
+          "median": 11.4,
+          "min": 11.4,
+          "max": 11.4,
+          "q1": 11.4,
+          "q3": 11.4,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            11.4,
+            11.4,
+            11.4
+          ]
+        },
+        "convergence_time_s": {
+          "n": 3,
+          "mean": 43.87,
+          "sd": 0.46,
+          "median": 43.6,
+          "min": 43.6,
+          "max": 44.4,
+          "q1": 43.6,
+          "q3": 44.0,
+          "iqr": 0.4,
+          "deterministic": false,
+          "values": [
+            43.6,
+            43.6,
+            44.4
+          ]
+        },
+        "t_init_s": {
+          "n": 3,
+          "mean": 46.93,
+          "sd": 4.41,
+          "median": 44.8,
+          "min": 44.0,
+          "max": 52.0,
+          "q1": 44.4,
+          "q3": 48.4,
+          "iqr": 4.0,
+          "deterministic": false,
+          "values": [
+            52.0,
+            44.0,
+            44.8
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 3,
+          "mean": 6.83,
+          "sd": 0.23,
+          "median": 6.7,
+          "min": 6.7,
+          "max": 7.1,
+          "q1": 6.7,
+          "q3": 6.9,
+          "iqr": 0.2,
+          "deterministic": false,
+          "values": [
+            7.1,
+            6.7,
+            6.7
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 3,
+          "mean": 36.83,
+          "sd": 4.76,
+          "median": 37.2,
+          "min": 31.9,
+          "max": 41.4,
+          "q1": 34.55,
+          "q3": 39.3,
+          "iqr": 4.75,
+          "deterministic": false,
+          "values": [
+            37.2,
+            41.4,
+            31.9
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 3,
+          "mean": 46.95,
+          "sd": 4.46,
+          "median": 45.86,
+          "min": 43.14,
+          "max": 51.86,
+          "q1": 44.5,
+          "q3": 48.86,
+          "iqr": 4.36,
+          "deterministic": false,
+          "values": [
+            45.86,
+            51.86,
+            43.14
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 3,
+        "mean": 10.12,
+        "sd": 1.32,
+        "median": 10.46,
+        "min": 8.66,
+        "max": 11.24,
+        "q1": 9.56,
+        "q3": 10.85,
+        "iqr": 1.29,
+        "deterministic": false,
+        "values": [
+          8.66,
+          10.46,
+          11.24
+        ]
+      },
+      "rtt_delta_up": 3,
+      "failover_mechanism": [
+        "SPF"
+      ]
+    },
+    "OSPF-16R-matched": {
+      "protocol": "OSPF",
+      "scale_routers": 16,
+      "timer_mode": "matched",
+      "n_trials": 3,
+      "run_order": [
+        "36",
+        "37",
+        "38"
+      ],
+      "metrics": {
+        "adjacency_time_s": {
+          "n": 3,
+          "mean": 12.97,
+          "sd": 0.06,
+          "median": 13.0,
+          "min": 12.9,
+          "max": 13.0,
+          "q1": 12.95,
+          "q3": 13.0,
+          "iqr": 0.05,
+          "deterministic": false,
+          "values": [
+            12.9,
+            13.0,
+            13.0
+          ]
+        },
+        "convergence_time_s": {
+          "n": 3,
+          "mean": 40.0,
+          "sd": 0.52,
+          "median": 39.7,
+          "min": 39.7,
+          "max": 40.6,
+          "q1": 39.7,
+          "q3": 40.15,
+          "iqr": 0.45,
+          "deterministic": false,
+          "values": [
+            39.7,
+            39.7,
+            40.6
+          ]
+        },
+        "t_init_s": {
+          "n": 3,
+          "mean": 43.23,
+          "sd": 4.67,
+          "median": 41.0,
+          "min": 40.1,
+          "max": 48.6,
+          "q1": 40.55,
+          "q3": 44.8,
+          "iqr": 4.25,
+          "deterministic": false,
+          "values": [
+            48.6,
+            40.1,
+            41.0
+          ]
+        },
+        "failover_recovery_s": {
+          "n": 3,
+          "mean": 6.97,
+          "sd": 0.23,
+          "median": 7.1,
+          "min": 6.7,
+          "max": 7.1,
+          "q1": 6.9,
+          "q3": 7.1,
+          "iqr": 0.2,
+          "deterministic": false,
+          "values": [
+            7.1,
+            6.7,
+            7.1
+          ]
+        },
+        "packet_loss_pct": {
+          "n": 3,
+          "mean": 1.67,
+          "sd": 0.0,
+          "median": 1.67,
+          "min": 1.67,
+          "max": 1.67,
+          "q1": 1.67,
+          "q3": 1.67,
+          "iqr": 0.0,
+          "deterministic": true,
+          "values": [
+            1.67,
+            1.67,
+            1.67
+          ]
+        },
+        "rtt_pre_ms": {
+          "n": 3,
+          "mean": 52.93,
+          "sd": 3.45,
+          "median": 52.9,
+          "min": 49.5,
+          "max": 56.4,
+          "q1": 51.2,
+          "q3": 54.65,
+          "iqr": 3.45,
+          "deterministic": false,
+          "values": [
+            52.9,
+            56.4,
+            49.5
+          ]
+        },
+        "rtt_post_ms": {
+          "n": 3,
+          "mean": 51.33,
+          "sd": 14.28,
+          "median": 45.71,
+          "min": 40.71,
+          "max": 67.57,
+          "q1": 43.21,
+          "q3": 56.64,
+          "iqr": 13.43,
+          "deterministic": false,
+          "values": [
+            40.71,
+            67.57,
+            45.71
+          ]
+        }
+      },
+      "rtt_delta": {
+        "n": 3,
+        "mean": -1.6,
+        "sd": 11.83,
+        "median": -3.79,
+        "min": -12.19,
+        "max": 11.17,
+        "q1": -7.99,
+        "q3": 3.69,
+        "iqr": 11.68,
+        "deterministic": false,
+        "values": [
+          -12.19,
+          11.17,
+          -3.79
+        ]
+      },
+      "rtt_delta_up": 1,
+      "failover_mechanism": [
+        "SPF"
+      ]
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "statement": "Waktu konvergensi awal OSPF dan EIGRP berbeda",
+      "metric": "convergence_time_s",
+      "decision": "Didukung Sebagian",
+      "rationale": "5/8 perbandingan signifikan setelah Holm-Bonferroni",
+      "family": [
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 23.6,
+            "sd": 3.82,
+            "median": 23.6,
+            "min": 20.9,
+            "max": 26.3,
+            "q1": 22.25,
+            "q3": 24.95,
+            "iqr": 2.7,
+            "deterministic": false,
+            "values": [
+              26.3,
+              20.9
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 11.8,
+            "sd": 2.12,
+            "median": 11.8,
+            "min": 10.3,
+            "max": 13.3,
+            "q1": 11.05,
+            "q3": 12.55,
+            "iqr": 1.5,
+            "deterministic": false,
+            "values": [
+              10.3,
+              13.3
+            ]
+          },
+          "delta_mean": 11.8,
+          "delta_median": 11.8,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 3.82,
+          "p": 0.09027,
+          "mannwhitney_u": 4.0,
+          "p_mannwhitney": 0.33333,
+          "diff_mean": 11.8,
+          "se": 3.089,
+          "ci95_low": -5.76,
+          "ci95_high": 29.36,
+          "hypothesis": "H1",
+          "metric": "convergence_time_s",
+          "timer_mode": "default",
+          "scale_routers": 4,
+          "comparison": "OSPF-4R-default vs EIGRP-4R-default",
+          "p_adj": 0.18702
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 31.75,
+            "sd": 0.07,
+            "median": 31.75,
+            "min": 31.7,
+            "max": 31.8,
+            "q1": 31.73,
+            "q3": 31.77,
+            "iqr": 0.05,
+            "deterministic": false,
+            "values": [
+              31.7,
+              31.8
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 13.35,
+            "sd": 0.07,
+            "median": 13.35,
+            "min": 13.3,
+            "max": 13.4,
+            "q1": 13.33,
+            "q3": 13.38,
+            "iqr": 0.05,
+            "deterministic": false,
+            "values": [
+              13.4,
+              13.3
+            ]
+          },
+          "delta_mean": 18.4,
+          "delta_median": 18.4,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 260.215,
+          "p": 1e-05,
+          "mannwhitney_u": 4.0,
+          "p_mannwhitney": 0.33333,
+          "diff_mean": 18.4,
+          "se": 0.071,
+          "ci95_low": 18.1,
+          "ci95_high": 18.7,
+          "hypothesis": "H1",
+          "metric": "convergence_time_s",
+          "timer_mode": "default",
+          "scale_routers": 8,
+          "comparison": "OSPF-8R-default vs EIGRP-8R-default",
+          "p_adj": 8e-05
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 40.8,
+            "sd": 3.82,
+            "median": 40.8,
+            "min": 38.1,
+            "max": 43.5,
+            "q1": 39.45,
+            "q3": 42.15,
+            "iqr": 2.7,
+            "deterministic": false,
+            "values": [
+              38.1,
+              43.5
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 13.35,
+            "sd": 0.07,
+            "median": 13.35,
+            "min": 13.3,
+            "max": 13.4,
+            "q1": 13.33,
+            "q3": 13.38,
+            "iqr": 0.05,
+            "deterministic": false,
+            "values": [
+              13.4,
+              13.3
+            ]
+          },
+          "delta_mean": 27.45,
+          "delta_median": 27.45,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 10.165,
+          "p": 0.06234,
+          "mannwhitney_u": 4.0,
+          "p_mannwhitney": 0.33333,
+          "diff_mean": 27.45,
+          "se": 2.7,
+          "ci95_low": -6.81,
+          "ci95_high": 61.71,
+          "hypothesis": "H1",
+          "metric": "convergence_time_s",
+          "timer_mode": "default",
+          "scale_routers": 12,
+          "comparison": "OSPF-12R-default vs EIGRP-12R-default",
+          "p_adj": 0.18702
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 42.55,
+            "sd": 4.03,
+            "median": 42.55,
+            "min": 39.7,
+            "max": 45.4,
+            "q1": 41.12,
+            "q3": 43.98,
+            "iqr": 2.85,
+            "deterministic": false,
+            "values": [
+              39.7,
+              45.4
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 14.85,
+            "sd": 0.07,
+            "median": 14.85,
+            "min": 14.8,
+            "max": 14.9,
+            "q1": 14.83,
+            "q3": 14.88,
+            "iqr": 0.05,
+            "deterministic": false,
+            "values": [
+              14.8,
+              14.9
+            ]
+          },
+          "delta_mean": 27.7,
+          "delta_median": 27.7,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 9.718,
+          "p": 0.0652,
+          "mannwhitney_u": 4.0,
+          "p_mannwhitney": 0.33333,
+          "diff_mean": 27.7,
+          "se": 2.85,
+          "ci95_low": -8.47,
+          "ci95_high": 63.87,
+          "hypothesis": "H1",
+          "metric": "convergence_time_s",
+          "timer_mode": "default",
+          "scale_routers": 16,
+          "comparison": "OSPF-16R-default vs EIGRP-16R-default",
+          "p_adj": 0.18702
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 23.0,
+            "sd": 2.89,
+            "median": 21.8,
+            "min": 20.9,
+            "max": 26.3,
+            "q1": 21.35,
+            "q3": 24.05,
+            "iqr": 2.7,
+            "deterministic": false,
+            "values": [
+              26.3,
+              20.9,
+              21.8
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 11.8,
+            "sd": 1.5,
+            "median": 11.8,
+            "min": 10.3,
+            "max": 13.3,
+            "q1": 11.05,
+            "q3": 12.55,
+            "iqr": 1.5,
+            "deterministic": false,
+            "values": [
+              10.3,
+              11.8,
+              13.3
+            ]
+          },
+          "delta_mean": 11.2,
+          "delta_median": 10.0,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 5.953,
+          "p": 0.00946,
+          "mannwhitney_u": 9.0,
+          "p_mannwhitney": 0.1,
+          "diff_mean": 11.2,
+          "se": 1.881,
+          "ci95_low": 5.22,
+          "ci95_high": 17.18,
+          "hypothesis": "H1",
+          "metric": "convergence_time_s",
+          "timer_mode": "matched",
+          "scale_routers": 4,
+          "comparison": "OSPF-4R-matched vs EIGRP-4R-matched",
+          "p_adj": 0.03784
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 35.97,
+            "sd": 2.95,
+            "median": 37.2,
+            "min": 32.6,
+            "max": 38.1,
+            "q1": 34.9,
+            "q3": 37.65,
+            "iqr": 2.75,
+            "deterministic": false,
+            "values": [
+              32.6,
+              38.1,
+              37.2
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 13.33,
+            "sd": 0.06,
+            "median": 13.3,
+            "min": 13.3,
+            "max": 13.4,
+            "q1": 13.3,
+            "q3": 13.35,
+            "iqr": 0.05,
+            "deterministic": false,
+            "values": [
+              13.3,
+              13.3,
+              13.4
+            ]
+          },
+          "delta_mean": 22.64,
+          "delta_median": 23.9,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 13.286,
+          "p": 0.0056,
+          "mannwhitney_u": 9.0,
+          "p_mannwhitney": 0.07652,
+          "diff_mean": 22.63,
+          "se": 1.704,
+          "ci95_low": 15.31,
+          "ci95_high": 29.96,
+          "hypothesis": "H1",
+          "metric": "convergence_time_s",
+          "timer_mode": "matched",
+          "scale_routers": 8,
+          "comparison": "OSPF-8R-matched vs EIGRP-8R-matched",
+          "p_adj": 0.028
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 43.87,
+            "sd": 0.46,
+            "median": 43.6,
+            "min": 43.6,
+            "max": 44.4,
+            "q1": 43.6,
+            "q3": 44.0,
+            "iqr": 0.4,
+            "deterministic": false,
+            "values": [
+              43.6,
+              43.6,
+              44.4
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 13.37,
+            "sd": 0.06,
+            "median": 13.4,
+            "min": 13.3,
+            "max": 13.4,
+            "q1": 13.35,
+            "q3": 13.4,
+            "iqr": 0.05,
+            "deterministic": false,
+            "values": [
+              13.4,
+              13.3,
+              13.4
+            ]
+          },
+          "delta_mean": 30.5,
+          "delta_median": 30.2,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 113.492,
+          "p": 6e-05,
+          "mannwhitney_u": 9.0,
+          "p_mannwhitney": 0.0722,
+          "diff_mean": 30.5,
+          "se": 0.269,
+          "ci95_low": 29.38,
+          "ci95_high": 31.62,
+          "hypothesis": "H1",
+          "metric": "convergence_time_s",
+          "timer_mode": "matched",
+          "scale_routers": 12,
+          "comparison": "OSPF-12R-matched vs EIGRP-12R-matched",
+          "p_adj": 0.00042
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 40.0,
+            "sd": 0.52,
+            "median": 39.7,
+            "min": 39.7,
+            "max": 40.6,
+            "q1": 39.7,
+            "q3": 40.15,
+            "iqr": 0.45,
+            "deterministic": false,
+            "values": [
+              39.7,
+              39.7,
+              40.6
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 14.93,
+            "sd": 0.06,
+            "median": 14.9,
+            "min": 14.9,
+            "max": 15.0,
+            "q1": 14.9,
+            "q3": 14.95,
+            "iqr": 0.05,
+            "deterministic": false,
+            "values": [
+              14.9,
+              14.9,
+              15.0
+            ]
+          },
+          "delta_mean": 25.07,
+          "delta_median": 24.8,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 83.045,
+          "p": 0.00012,
+          "mannwhitney_u": 9.0,
+          "p_mannwhitney": 0.0722,
+          "diff_mean": 25.07,
+          "se": 0.302,
+          "ci95_low": 23.8,
+          "ci95_high": 26.34,
+          "hypothesis": "H1",
+          "metric": "convergence_time_s",
+          "timer_mode": "matched",
+          "scale_routers": 16,
+          "comparison": "OSPF-16R-matched vs EIGRP-16R-matched",
+          "p_adj": 0.00072
+        }
+      ]
+    },
+    "H2": {
+      "statement": "EIGRP memulihkan kegagalan tautan lebih cepat daripada OSPF",
+      "metric": "failover_recovery_s",
+      "decision": "Didukung Sebagian",
+      "rationale": "4/8 perbandingan signifikan setelah Holm-Bonferroni",
+      "family": [
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 6.5,
+            "sd": 0.28,
+            "median": 6.5,
+            "min": 6.3,
+            "max": 6.7,
+            "q1": 6.4,
+            "q3": 6.6,
+            "iqr": 0.2,
+            "deterministic": false,
+            "values": [
+              6.7,
+              6.3
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 0.6,
+            "sd": 0.0,
+            "median": 0.6,
+            "min": 0.6,
+            "max": 0.6,
+            "q1": 0.6,
+            "q3": 0.6,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              0.6,
+              0.6
+            ]
+          },
+          "delta_mean": 5.9,
+          "delta_median": 5.9,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 29.5,
+          "p": 0.02157,
+          "mannwhitney_u": 4.0,
+          "p_mannwhitney": 0.22067,
+          "diff_mean": 5.9,
+          "se": 0.2,
+          "ci95_low": 3.36,
+          "ci95_high": 8.44,
+          "hypothesis": "H2",
+          "metric": "failover_recovery_s",
+          "timer_mode": "default",
+          "scale_routers": 4,
+          "comparison": "OSPF-4R-default vs EIGRP-4R-default",
+          "p_adj": 0.02157
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 6.7,
+            "sd": 0.0,
+            "median": 6.7,
+            "min": 6.7,
+            "max": 6.7,
+            "q1": 6.7,
+            "q3": 6.7,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              6.7,
+              6.7
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 0.6,
+            "sd": 0.0,
+            "median": 0.6,
+            "min": 0.6,
+            "max": 0.6,
+            "q1": 0.6,
+            "q3": 0.6,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              0.6,
+              0.6
+            ]
+          },
+          "delta_mean": 6.1,
+          "delta_median": 6.1,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H2",
+          "metric": "failover_recovery_s",
+          "timer_mode": "default",
+          "scale_routers": 8,
+          "comparison": "OSPF-8R-default vs EIGRP-8R-default"
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 6.7,
+            "sd": 0.0,
+            "median": 6.7,
+            "min": 6.7,
+            "max": 6.7,
+            "q1": 6.7,
+            "q3": 6.7,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              6.7,
+              6.7
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 0.6,
+            "sd": 0.0,
+            "median": 0.6,
+            "min": 0.6,
+            "max": 0.6,
+            "q1": 0.6,
+            "q3": 0.6,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              0.6,
+              0.6
+            ]
+          },
+          "delta_mean": 6.1,
+          "delta_median": 6.1,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H2",
+          "metric": "failover_recovery_s",
+          "timer_mode": "default",
+          "scale_routers": 12,
+          "comparison": "OSPF-12R-default vs EIGRP-12R-default"
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 7.1,
+            "sd": 0.0,
+            "median": 7.1,
+            "min": 7.1,
+            "max": 7.1,
+            "q1": 7.1,
+            "q3": 7.1,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              7.1,
+              7.1
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 0.6,
+            "sd": 0.0,
+            "median": 0.6,
+            "min": 0.6,
+            "max": 0.6,
+            "q1": 0.6,
+            "q3": 0.6,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              0.6,
+              0.6
+            ]
+          },
+          "delta_mean": 6.5,
+          "delta_median": 6.5,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H2",
+          "metric": "failover_recovery_s",
+          "timer_mode": "default",
+          "scale_routers": 16,
+          "comparison": "OSPF-16R-default vs EIGRP-16R-default"
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 6.57,
+            "sd": 0.23,
+            "median": 6.7,
+            "min": 6.3,
+            "max": 6.7,
+            "q1": 6.5,
+            "q3": 6.7,
+            "iqr": 0.2,
+            "deterministic": false,
+            "values": [
+              6.7,
+              6.3,
+              6.7
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 0.6,
+            "sd": 0.0,
+            "median": 0.6,
+            "min": 0.6,
+            "max": 0.6,
+            "q1": 0.6,
+            "q3": 0.6,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              0.6,
+              0.6,
+              0.6
+            ]
+          },
+          "delta_mean": 5.97,
+          "delta_median": 6.1,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 44.75,
+          "p": 0.0005,
+          "mannwhitney_u": 9.0,
+          "p_mannwhitney": 0.05935,
+          "diff_mean": 5.97,
+          "se": 0.133,
+          "ci95_low": 5.39,
+          "ci95_high": 6.54,
+          "hypothesis": "H2",
+          "metric": "failover_recovery_s",
+          "timer_mode": "matched",
+          "scale_routers": 4,
+          "comparison": "OSPF-4R-matched vs EIGRP-4R-matched",
+          "p_adj": 0.00176
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 6.7,
+            "sd": 0.0,
+            "median": 6.7,
+            "min": 6.7,
+            "max": 6.7,
+            "q1": 6.7,
+            "q3": 6.7,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              6.7,
+              6.7,
+              6.7
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 0.6,
+            "sd": 0.0,
+            "median": 0.6,
+            "min": 0.6,
+            "max": 0.6,
+            "q1": 0.6,
+            "q3": 0.6,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              0.6,
+              0.6,
+              0.6
+            ]
+          },
+          "delta_mean": 6.1,
+          "delta_median": 6.1,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H2",
+          "metric": "failover_recovery_s",
+          "timer_mode": "matched",
+          "scale_routers": 8,
+          "comparison": "OSPF-8R-matched vs EIGRP-8R-matched"
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 6.83,
+            "sd": 0.23,
+            "median": 6.7,
+            "min": 6.7,
+            "max": 7.1,
+            "q1": 6.7,
+            "q3": 6.9,
+            "iqr": 0.2,
+            "deterministic": false,
+            "values": [
+              7.1,
+              6.7,
+              6.7
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 0.6,
+            "sd": 0.0,
+            "median": 0.6,
+            "min": 0.6,
+            "max": 0.6,
+            "q1": 0.6,
+            "q3": 0.6,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              0.6,
+              0.6,
+              0.6
+            ]
+          },
+          "delta_mean": 6.23,
+          "delta_median": 6.1,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 46.75,
+          "p": 0.00046,
+          "mannwhitney_u": 9.0,
+          "p_mannwhitney": 0.05935,
+          "diff_mean": 6.23,
+          "se": 0.133,
+          "ci95_low": 5.66,
+          "ci95_high": 6.81,
+          "hypothesis": "H2",
+          "metric": "failover_recovery_s",
+          "timer_mode": "matched",
+          "scale_routers": 12,
+          "comparison": "OSPF-12R-matched vs EIGRP-12R-matched",
+          "p_adj": 0.00176
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 6.97,
+            "sd": 0.23,
+            "median": 7.1,
+            "min": 6.7,
+            "max": 7.1,
+            "q1": 6.9,
+            "q3": 7.1,
+            "iqr": 0.2,
+            "deterministic": false,
+            "values": [
+              7.1,
+              6.7,
+              7.1
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 0.6,
+            "sd": 0.0,
+            "median": 0.6,
+            "min": 0.6,
+            "max": 0.6,
+            "q1": 0.6,
+            "q3": 0.6,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              0.6,
+              0.6,
+              0.6
+            ]
+          },
+          "delta_mean": 6.37,
+          "delta_median": 6.5,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 47.75,
+          "p": 0.00044,
+          "mannwhitney_u": 9.0,
+          "p_mannwhitney": 0.05935,
+          "diff_mean": 6.37,
+          "se": 0.133,
+          "ci95_low": 5.79,
+          "ci95_high": 6.94,
+          "hypothesis": "H2",
+          "metric": "failover_recovery_s",
+          "timer_mode": "matched",
+          "scale_routers": 16,
+          "comparison": "OSPF-16R-matched vs EIGRP-16R-matched",
+          "p_adj": 0.00176
+        }
+      ]
+    },
+    "H3": {
+      "statement": "Packet loss OSPF dan EIGRP berbeda selama failover",
+      "metric": "packet_loss_pct",
+      "decision": "Ditolak (deterministik)",
+      "rationale": "seluruh sel varians nol dan selisih rata-rata nol: tidak ada perbedaan terukur",
+      "family": [
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67
+            ]
+          },
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H3",
+          "metric": "packet_loss_pct",
+          "timer_mode": "default",
+          "scale_routers": 4,
+          "comparison": "OSPF-4R-default vs EIGRP-4R-default"
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67
+            ]
+          },
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H3",
+          "metric": "packet_loss_pct",
+          "timer_mode": "default",
+          "scale_routers": 8,
+          "comparison": "OSPF-8R-default vs EIGRP-8R-default"
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67
+            ]
+          },
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H3",
+          "metric": "packet_loss_pct",
+          "timer_mode": "default",
+          "scale_routers": 12,
+          "comparison": "OSPF-12R-default vs EIGRP-12R-default"
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67
+            ]
+          },
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H3",
+          "metric": "packet_loss_pct",
+          "timer_mode": "default",
+          "scale_routers": 16,
+          "comparison": "OSPF-16R-default vs EIGRP-16R-default"
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67,
+              1.67
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67,
+              1.67
+            ]
+          },
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H3",
+          "metric": "packet_loss_pct",
+          "timer_mode": "matched",
+          "scale_routers": 4,
+          "comparison": "OSPF-4R-matched vs EIGRP-4R-matched"
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67,
+              1.67
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67,
+              1.67
+            ]
+          },
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H3",
+          "metric": "packet_loss_pct",
+          "timer_mode": "matched",
+          "scale_routers": 8,
+          "comparison": "OSPF-8R-matched vs EIGRP-8R-matched"
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67,
+              1.67
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67,
+              1.67
+            ]
+          },
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H3",
+          "metric": "packet_loss_pct",
+          "timer_mode": "matched",
+          "scale_routers": 12,
+          "comparison": "OSPF-12R-matched vs EIGRP-12R-matched"
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67,
+              1.67
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 1.67,
+            "sd": 0.0,
+            "median": 1.67,
+            "min": 1.67,
+            "max": 1.67,
+            "q1": 1.67,
+            "q3": 1.67,
+            "iqr": 0.0,
+            "deterministic": true,
+            "values": [
+              1.67,
+              1.67,
+              1.67
+            ]
+          },
+          "delta_mean": 0.0,
+          "delta_median": 0.0,
+          "deterministic": true,
+          "test": "deskriptif (varians nol / n < 2)",
+          "hypothesis": "H3",
+          "metric": "packet_loss_pct",
+          "timer_mode": "matched",
+          "scale_routers": 16,
+          "comparison": "OSPF-16R-matched vs EIGRP-16R-matched"
+        }
+      ]
+    },
+    "H4": {
+      "statement": "RTT berubah setelah failover dan berbeda antarprotokol",
+      "metric": "rtt_delta_ms",
+      "decision": "Ditolak",
+      "rationale": "tidak ada perbandingan yang signifikan setelah koreksi Holm-Bonferroni",
+      "family": [
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 19.1,
+            "sd": 2.45,
+            "median": 19.1,
+            "min": 17.37,
+            "max": 20.83,
+            "q1": 18.23,
+            "q3": 19.96,
+            "iqr": 1.73,
+            "deterministic": false,
+            "values": [
+              17.37,
+              20.83
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 17.05,
+            "sd": 3.97,
+            "median": 17.05,
+            "min": 14.24,
+            "max": 19.86,
+            "q1": 15.64,
+            "q3": 18.45,
+            "iqr": 2.81,
+            "deterministic": false,
+            "values": [
+              14.24,
+              19.86
+            ]
+          },
+          "delta_mean": 2.05,
+          "delta_median": 2.05,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 0.621,
+          "p": 0.60873,
+          "mannwhitney_u": 3.0,
+          "p_mannwhitney": 0.66667,
+          "diff_mean": 2.05,
+          "se": 3.3,
+          "ci95_low": -15.3,
+          "ci95_high": 19.4,
+          "hypothesis": "H4",
+          "metric": "rtt_delta_ms",
+          "timer_mode": "default",
+          "scale_routers": 4,
+          "comparison": "OSPF-4R-default vs EIGRP-4R-default",
+          "p_adj": 1.0
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 17.52,
+            "sd": 3.84,
+            "median": 17.52,
+            "min": 14.8,
+            "max": 20.23,
+            "q1": 16.16,
+            "q3": 18.87,
+            "iqr": 2.72,
+            "deterministic": false,
+            "values": [
+              14.8,
+              20.23
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 14.49,
+            "sd": 5.16,
+            "median": 14.49,
+            "min": 10.84,
+            "max": 18.14,
+            "q1": 12.66,
+            "q3": 16.32,
+            "iqr": 3.65,
+            "deterministic": false,
+            "values": [
+              10.84,
+              18.14
+            ]
+          },
+          "delta_mean": 3.03,
+          "delta_median": 3.03,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 0.665,
+          "p": 0.57936,
+          "mannwhitney_u": 3.0,
+          "p_mannwhitney": 0.66667,
+          "diff_mean": 3.03,
+          "se": 4.549,
+          "ci95_low": -18.18,
+          "ci95_high": 24.23,
+          "hypothesis": "H4",
+          "metric": "rtt_delta_ms",
+          "timer_mode": "default",
+          "scale_routers": 8,
+          "comparison": "OSPF-8R-default vs EIGRP-8R-default",
+          "p_adj": 1.0
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": 10.55,
+            "sd": 12.93,
+            "median": 10.55,
+            "min": 1.41,
+            "max": 19.7,
+            "q1": 5.98,
+            "q3": 15.13,
+            "iqr": 9.14,
+            "deterministic": false,
+            "values": [
+              1.41,
+              19.7
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": 7.1,
+            "sd": 6.07,
+            "median": 7.1,
+            "min": 2.8,
+            "max": 11.39,
+            "q1": 4.95,
+            "q3": 9.24,
+            "iqr": 4.29,
+            "deterministic": false,
+            "values": [
+              11.39,
+              2.8
+            ]
+          },
+          "delta_mean": 3.45,
+          "delta_median": 3.45,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 0.342,
+          "p": 0.77579,
+          "mannwhitney_u": 2.0,
+          "p_mannwhitney": 1.0,
+          "diff_mean": 3.46,
+          "se": 10.103,
+          "ci95_low": -62.32,
+          "ci95_high": 69.24,
+          "hypothesis": "H4",
+          "metric": "rtt_delta_ms",
+          "timer_mode": "default",
+          "scale_routers": 12,
+          "comparison": "OSPF-12R-default vs EIGRP-12R-default",
+          "p_adj": 1.0
+        },
+        {
+          "group_a": {
+            "n": 2,
+            "mean": -11.11,
+            "sd": 4.38,
+            "median": -11.11,
+            "min": -14.2,
+            "max": -8.01,
+            "q1": -12.65,
+            "q3": -9.56,
+            "iqr": 3.1,
+            "deterministic": false,
+            "values": [
+              -14.2,
+              -8.01
+            ]
+          },
+          "group_b": {
+            "n": 2,
+            "mean": -11.57,
+            "sd": 0.95,
+            "median": -11.57,
+            "min": -12.24,
+            "max": -10.9,
+            "q1": -11.91,
+            "q3": -11.23,
+            "iqr": 0.67,
+            "deterministic": false,
+            "values": [
+              -12.24,
+              -10.9
+            ]
+          },
+          "delta_mean": 0.46,
+          "delta_median": 0.46,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 0.147,
+          "p": 0.90558,
+          "mannwhitney_u": 2.0,
+          "p_mannwhitney": 1.0,
+          "diff_mean": 0.46,
+          "se": 3.167,
+          "ci95_low": -32.49,
+          "ci95_high": 33.42,
+          "hypothesis": "H4",
+          "metric": "rtt_delta_ms",
+          "timer_mode": "default",
+          "scale_routers": 16,
+          "comparison": "OSPF-16R-default vs EIGRP-16R-default",
+          "p_adj": 1.0
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 17.53,
+            "sd": 2.84,
+            "median": 17.64,
+            "min": 14.63,
+            "max": 20.31,
+            "q1": 16.14,
+            "q3": 18.98,
+            "iqr": 2.84,
+            "deterministic": false,
+            "values": [
+              20.31,
+              17.64,
+              14.63
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 16.78,
+            "sd": 2.67,
+            "median": 18.04,
+            "min": 13.71,
+            "max": 18.59,
+            "q1": 15.88,
+            "q3": 18.31,
+            "iqr": 2.44,
+            "deterministic": false,
+            "values": [
+              13.71,
+              18.04,
+              18.59
+            ]
+          },
+          "delta_mean": 0.75,
+          "delta_median": -0.4,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 0.332,
+          "p": 0.75696,
+          "mannwhitney_u": 5.0,
+          "p_mannwhitney": 1.0,
+          "diff_mean": 0.75,
+          "se": 2.252,
+          "ci95_low": -5.52,
+          "ci95_high": 7.01,
+          "hypothesis": "H4",
+          "metric": "rtt_delta_ms",
+          "timer_mode": "matched",
+          "scale_routers": 4,
+          "comparison": "OSPF-4R-matched vs EIGRP-4R-matched",
+          "p_adj": 1.0
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 15.7,
+            "sd": 0.97,
+            "median": 16.16,
+            "min": 14.59,
+            "max": 16.36,
+            "q1": 15.38,
+            "q3": 16.26,
+            "iqr": 0.88,
+            "deterministic": false,
+            "values": [
+              16.16,
+              14.59,
+              16.36
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 17.69,
+            "sd": 5.54,
+            "median": 16.93,
+            "min": 12.56,
+            "max": 23.57,
+            "q1": 14.75,
+            "q3": 20.25,
+            "iqr": 5.5,
+            "deterministic": false,
+            "values": [
+              12.56,
+              16.93,
+              23.57
+            ]
+          },
+          "delta_mean": -1.99,
+          "delta_median": -0.77,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": -0.61,
+          "p": 0.60057,
+          "mannwhitney_u": 3.0,
+          "p_mannwhitney": 0.7,
+          "diff_mean": -1.98,
+          "se": 3.249,
+          "ci95_low": -15.22,
+          "ci95_high": 11.25,
+          "hypothesis": "H4",
+          "metric": "rtt_delta_ms",
+          "timer_mode": "matched",
+          "scale_routers": 8,
+          "comparison": "OSPF-8R-matched vs EIGRP-8R-matched",
+          "p_adj": 1.0
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": 10.12,
+            "sd": 1.32,
+            "median": 10.46,
+            "min": 8.66,
+            "max": 11.24,
+            "q1": 9.56,
+            "q3": 10.85,
+            "iqr": 1.29,
+            "deterministic": false,
+            "values": [
+              8.66,
+              10.46,
+              11.24
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": 12.03,
+            "sd": 7.27,
+            "median": 8.89,
+            "min": 6.86,
+            "max": 20.34,
+            "q1": 7.88,
+            "q3": 14.62,
+            "iqr": 6.74,
+            "deterministic": false,
+            "values": [
+              6.86,
+              20.34,
+              8.89
+            ]
+          },
+          "delta_mean": -1.91,
+          "delta_median": 1.57,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": -0.448,
+          "p": 0.6957,
+          "mannwhitney_u": 5.0,
+          "p_mannwhitney": 1.0,
+          "diff_mean": -1.91,
+          "se": 4.265,
+          "ci95_low": -19.21,
+          "ci95_high": 15.39,
+          "hypothesis": "H4",
+          "metric": "rtt_delta_ms",
+          "timer_mode": "matched",
+          "scale_routers": 12,
+          "comparison": "OSPF-12R-matched vs EIGRP-12R-matched",
+          "p_adj": 1.0
+        },
+        {
+          "group_a": {
+            "n": 3,
+            "mean": -1.6,
+            "sd": 11.83,
+            "median": -3.79,
+            "min": -12.19,
+            "max": 11.17,
+            "q1": -7.99,
+            "q3": 3.69,
+            "iqr": 11.68,
+            "deterministic": false,
+            "values": [
+              -12.19,
+              11.17,
+              -3.79
+            ]
+          },
+          "group_b": {
+            "n": 3,
+            "mean": -10.2,
+            "sd": 8.75,
+            "median": -15.14,
+            "min": -15.36,
+            "max": -0.1,
+            "q1": -15.25,
+            "q3": -7.62,
+            "iqr": 7.63,
+            "deterministic": false,
+            "values": [
+              -15.36,
+              -15.14,
+              -0.1
+            ]
+          },
+          "delta_mean": 8.6,
+          "delta_median": 11.35,
+          "deterministic": false,
+          "test": "Welch t-test + Mann-Whitney U",
+          "t": 1.012,
+          "p": 0.37337,
+          "mannwhitney_u": 7.0,
+          "p_mannwhitney": 0.4,
+          "diff_mean": 8.6,
+          "se": 8.496,
+          "ci95_low": -15.81,
+          "ci95_high": 33.01,
+          "hypothesis": "H4",
+          "metric": "rtt_delta_ms",
+          "timer_mode": "matched",
+          "scale_routers": 16,
+          "comparison": "OSPF-16R-matched vs EIGRP-16R-matched",
+          "p_adj": 1.0
+        }
+      ]
+    }
+  },
+  "timer_effect": {
+    "EIGRP-4R-t_init_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 21.53,
+        "sd": 14.89,
+        "median": 13.7,
+        "min": 12.2,
+        "max": 38.7,
+        "q1": 12.95,
+        "q3": 26.2,
+        "iqr": 13.25,
+        "deterministic": false,
+        "values": [
+          38.7,
+          12.2,
+          13.7
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 26.45,
+        "sd": 18.03,
+        "median": 26.45,
+        "min": 13.7,
+        "max": 39.2,
+        "q1": 20.07,
+        "q3": 32.83,
+        "iqr": 12.75,
+        "deterministic": false,
+        "values": [
+          39.2,
+          13.7
+        ]
+      },
+      "delta_mean": -4.92,
+      "delta_median": -12.75,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -0.32,
+      "p": 0.78061,
+      "mannwhitney_u": 1.5,
+      "p_mannwhitney": 0.55362,
+      "diff_mean": -4.92,
+      "se": 15.376,
+      "ci95_low": -73.89,
+      "ci95_high": 64.05,
+      "comparison": "EIGRP-4R matched vs default"
+    },
+    "EIGRP-4R-failover_recovery_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6,
+        "q1": 0.6,
+        "q3": 0.6,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6,
+        "q1": 0.6,
+        "q3": 0.6,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          0.6,
+          0.6
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "EIGRP-4R matched vs default"
+    },
+    "EIGRP-4R-packet_loss_pct": {
+      "group_a": {
+        "n": 3,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67,
+          1.67
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "EIGRP-4R matched vs default"
+    },
+    "EIGRP-4R-adjacency_time_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 11.4,
+        "sd": 1.5,
+        "median": 11.4,
+        "min": 9.9,
+        "max": 12.9,
+        "q1": 10.65,
+        "q3": 12.15,
+        "iqr": 1.5,
+        "deterministic": false,
+        "values": [
+          9.9,
+          11.4,
+          12.9
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 11.4,
+        "sd": 2.12,
+        "median": 11.4,
+        "min": 9.9,
+        "max": 12.9,
+        "q1": 10.65,
+        "q3": 12.15,
+        "iqr": 1.5,
+        "deterministic": false,
+        "values": [
+          9.9,
+          12.9
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": 0.0,
+      "p": 1.0,
+      "mannwhitney_u": 3.0,
+      "p_mannwhitney": 1.0,
+      "diff_mean": 0.0,
+      "se": 1.732,
+      "ci95_low": -8.97,
+      "ci95_high": 8.97,
+      "comparison": "EIGRP-4R matched vs default"
+    },
+    "EIGRP-8R-t_init_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 21.73,
+        "sd": 13.83,
+        "median": 13.8,
+        "min": 13.7,
+        "max": 37.7,
+        "q1": 13.75,
+        "q3": 25.75,
+        "iqr": 12.0,
+        "deterministic": false,
+        "values": [
+          37.7,
+          13.7,
+          13.8
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 25.5,
+        "sd": 16.69,
+        "median": 25.5,
+        "min": 13.7,
+        "max": 37.3,
+        "q1": 19.6,
+        "q3": 31.4,
+        "iqr": 11.8,
+        "deterministic": false,
+        "values": [
+          37.3,
+          13.7
+        ]
+      },
+      "delta_mean": -3.77,
+      "delta_median": -11.7,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -0.264,
+      "p": 0.8171,
+      "mannwhitney_u": 3.5,
+      "p_mannwhitney": 1.0,
+      "diff_mean": -3.77,
+      "se": 14.247,
+      "ci95_low": -67.46,
+      "ci95_high": 59.93,
+      "comparison": "EIGRP-8R matched vs default"
+    },
+    "EIGRP-8R-failover_recovery_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6,
+        "q1": 0.6,
+        "q3": 0.6,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6,
+        "q1": 0.6,
+        "q3": 0.6,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          0.6,
+          0.6
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "EIGRP-8R matched vs default"
+    },
+    "EIGRP-8R-packet_loss_pct": {
+      "group_a": {
+        "n": 3,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67,
+          1.67
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "EIGRP-8R matched vs default"
+    },
+    "EIGRP-8R-adjacency_time_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 12.93,
+        "sd": 0.06,
+        "median": 12.9,
+        "min": 12.9,
+        "max": 13.0,
+        "q1": 12.9,
+        "q3": 12.95,
+        "iqr": 0.05,
+        "deterministic": false,
+        "values": [
+          12.9,
+          12.9,
+          13.0
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 12.95,
+        "sd": 0.07,
+        "median": 12.95,
+        "min": 12.9,
+        "max": 13.0,
+        "q1": 12.93,
+        "q3": 12.97,
+        "iqr": 0.05,
+        "deterministic": false,
+        "values": [
+          13.0,
+          12.9
+        ]
+      },
+      "delta_mean": -0.02,
+      "delta_median": -0.05,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -0.277,
+      "p": 0.80877,
+      "mannwhitney_u": 2.5,
+      "p_mannwhitney": 1.0,
+      "diff_mean": -0.02,
+      "se": 0.06,
+      "ci95_low": -0.29,
+      "ci95_high": 0.26,
+      "comparison": "EIGRP-8R matched vs default"
+    },
+    "EIGRP-12R-t_init_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 21.43,
+        "sd": 13.31,
+        "median": 13.8,
+        "min": 13.7,
+        "max": 36.8,
+        "q1": 13.75,
+        "q3": 25.3,
+        "iqr": 11.55,
+        "deterministic": false,
+        "values": [
+          36.8,
+          13.7,
+          13.8
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 24.8,
+        "sd": 15.7,
+        "median": 24.8,
+        "min": 13.7,
+        "max": 35.9,
+        "q1": 19.25,
+        "q3": 30.35,
+        "iqr": 11.1,
+        "deterministic": false,
+        "values": [
+          35.9,
+          13.7
+        ]
+      },
+      "delta_mean": -3.37,
+      "delta_median": -11.0,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -0.249,
+      "p": 0.82673,
+      "mannwhitney_u": 3.5,
+      "p_mannwhitney": 1.0,
+      "diff_mean": -3.37,
+      "se": 13.5,
+      "ci95_low": -62.53,
+      "ci95_high": 55.79,
+      "comparison": "EIGRP-12R matched vs default"
+    },
+    "EIGRP-12R-failover_recovery_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6,
+        "q1": 0.6,
+        "q3": 0.6,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6,
+        "q1": 0.6,
+        "q3": 0.6,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          0.6,
+          0.6
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "EIGRP-12R matched vs default"
+    },
+    "EIGRP-12R-packet_loss_pct": {
+      "group_a": {
+        "n": 3,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67,
+          1.67
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "EIGRP-12R matched vs default"
+    },
+    "EIGRP-12R-adjacency_time_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 12.93,
+        "sd": 0.06,
+        "median": 12.9,
+        "min": 12.9,
+        "max": 13.0,
+        "q1": 12.9,
+        "q3": 12.95,
+        "iqr": 0.05,
+        "deterministic": false,
+        "values": [
+          13.0,
+          12.9,
+          12.9
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 12.95,
+        "sd": 0.07,
+        "median": 12.95,
+        "min": 12.9,
+        "max": 13.0,
+        "q1": 12.93,
+        "q3": 12.97,
+        "iqr": 0.05,
+        "deterministic": false,
+        "values": [
+          13.0,
+          12.9
+        ]
+      },
+      "delta_mean": -0.02,
+      "delta_median": -0.05,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -0.277,
+      "p": 0.80877,
+      "mannwhitney_u": 2.5,
+      "p_mannwhitney": 1.0,
+      "diff_mean": -0.02,
+      "se": 0.06,
+      "ci95_low": -0.29,
+      "ci95_high": 0.26,
+      "comparison": "EIGRP-12R matched vs default"
+    },
+    "EIGRP-16R-t_init_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 24.53,
+        "sd": 15.91,
+        "median": 15.4,
+        "min": 15.3,
+        "max": 42.9,
+        "q1": 15.35,
+        "q3": 29.15,
+        "iqr": 13.8,
+        "deterministic": false,
+        "values": [
+          42.9,
+          15.3,
+          15.4
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 29.05,
+        "sd": 19.45,
+        "median": 29.05,
+        "min": 15.3,
+        "max": 42.8,
+        "q1": 22.18,
+        "q3": 35.92,
+        "iqr": 13.75,
+        "deterministic": false,
+        "values": [
+          42.8,
+          15.3
+        ]
+      },
+      "delta_mean": -4.52,
+      "delta_median": -13.65,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -0.273,
+      "p": 0.81151,
+      "mannwhitney_u": 3.5,
+      "p_mannwhitney": 1.0,
+      "diff_mean": -4.52,
+      "se": 16.535,
+      "ci95_low": -79.29,
+      "ci95_high": 70.26,
+      "comparison": "EIGRP-16R matched vs default"
+    },
+    "EIGRP-16R-failover_recovery_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6,
+        "q1": 0.6,
+        "q3": 0.6,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          0.6,
+          0.6,
+          0.6
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 0.6,
+        "sd": 0.0,
+        "median": 0.6,
+        "min": 0.6,
+        "max": 0.6,
+        "q1": 0.6,
+        "q3": 0.6,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          0.6,
+          0.6
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "EIGRP-16R matched vs default"
+    },
+    "EIGRP-16R-packet_loss_pct": {
+      "group_a": {
+        "n": 3,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67,
+          1.67
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "EIGRP-16R matched vs default"
+    },
+    "EIGRP-16R-adjacency_time_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 14.47,
+        "sd": 0.06,
+        "median": 14.5,
+        "min": 14.4,
+        "max": 14.5,
+        "q1": 14.45,
+        "q3": 14.5,
+        "iqr": 0.05,
+        "deterministic": false,
+        "values": [
+          14.5,
+          14.4,
+          14.5
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 14.45,
+        "sd": 0.07,
+        "median": 14.45,
+        "min": 14.4,
+        "max": 14.5,
+        "q1": 14.43,
+        "q3": 14.47,
+        "iqr": 0.05,
+        "deterministic": false,
+        "values": [
+          14.4,
+          14.5
+        ]
+      },
+      "delta_mean": 0.02,
+      "delta_median": 0.05,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": 0.277,
+      "p": 0.80877,
+      "mannwhitney_u": 3.5,
+      "p_mannwhitney": 1.0,
+      "diff_mean": 0.02,
+      "se": 0.06,
+      "ci95_low": -0.26,
+      "ci95_high": 0.29,
+      "comparison": "EIGRP-16R matched vs default"
+    },
+    "OSPF-4R-t_init_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 27.4,
+        "sd": 9.8,
+        "median": 22.2,
+        "min": 21.3,
+        "max": 38.7,
+        "q1": 21.75,
+        "q3": 30.45,
+        "iqr": 8.7,
+        "deterministic": false,
+        "values": [
+          38.7,
+          21.3,
+          22.2
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 29.75,
+        "sd": 11.95,
+        "median": 29.75,
+        "min": 21.3,
+        "max": 38.2,
+        "q1": 25.53,
+        "q3": 33.98,
+        "iqr": 8.45,
+        "deterministic": false,
+        "values": [
+          38.2,
+          21.3
+        ]
+      },
+      "delta_mean": -2.35,
+      "delta_median": -7.55,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -0.231,
+      "p": 0.83966,
+      "mannwhitney_u": 3.5,
+      "p_mannwhitney": 1.0,
+      "diff_mean": -2.35,
+      "se": 10.168,
+      "ci95_low": -48.25,
+      "ci95_high": 43.55,
+      "comparison": "OSPF-4R matched vs default"
+    },
+    "OSPF-4R-failover_recovery_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 6.57,
+        "sd": 0.23,
+        "median": 6.7,
+        "min": 6.3,
+        "max": 6.7,
+        "q1": 6.5,
+        "q3": 6.7,
+        "iqr": 0.2,
+        "deterministic": false,
+        "values": [
+          6.7,
+          6.3,
+          6.7
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 6.5,
+        "sd": 0.28,
+        "median": 6.5,
+        "min": 6.3,
+        "max": 6.7,
+        "q1": 6.4,
+        "q3": 6.6,
+        "iqr": 0.2,
+        "deterministic": false,
+        "values": [
+          6.7,
+          6.3
+        ]
+      },
+      "delta_mean": 0.07,
+      "delta_median": 0.2,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": 0.277,
+      "p": 0.80877,
+      "mannwhitney_u": 3.5,
+      "p_mannwhitney": 1.0,
+      "diff_mean": 0.07,
+      "se": 0.24,
+      "ci95_low": -1.02,
+      "ci95_high": 1.16,
+      "comparison": "OSPF-4R matched vs default"
+    },
+    "OSPF-4R-packet_loss_pct": {
+      "group_a": {
+        "n": 3,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67,
+          1.67
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "OSPF-4R matched vs default"
+    },
+    "OSPF-4R-adjacency_time_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 11.4,
+        "sd": 0.0,
+        "median": 11.4,
+        "min": 11.4,
+        "max": 11.4,
+        "q1": 11.4,
+        "q3": 11.4,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          11.4,
+          11.4,
+          11.4
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 11.4,
+        "sd": 0.0,
+        "median": 11.4,
+        "min": 11.4,
+        "max": 11.4,
+        "q1": 11.4,
+        "q3": 11.4,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          11.4,
+          11.4
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "OSPF-4R matched vs default"
+    },
+    "OSPF-8R-t_init_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 38.23,
+        "sd": 0.55,
+        "median": 38.5,
+        "min": 37.6,
+        "max": 38.6,
+        "q1": 38.05,
+        "q3": 38.55,
+        "iqr": 0.5,
+        "deterministic": false,
+        "values": [
+          38.6,
+          38.5,
+          37.6
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 34.95,
+        "sd": 3.89,
+        "median": 34.95,
+        "min": 32.2,
+        "max": 37.7,
+        "q1": 33.58,
+        "q3": 36.33,
+        "iqr": 2.75,
+        "deterministic": false,
+        "values": [
+          37.7,
+          32.2
+        ]
+      },
+      "delta_mean": 3.28,
+      "delta_median": 3.55,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": 1.186,
+      "p": 0.44198,
+      "mannwhitney_u": 5.0,
+      "p_mannwhitney": 0.4,
+      "diff_mean": 3.28,
+      "se": 2.768,
+      "ci95_low": -29.79,
+      "ci95_high": 36.36,
+      "comparison": "OSPF-8R matched vs default"
+    },
+    "OSPF-8R-failover_recovery_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 6.7,
+        "sd": 0.0,
+        "median": 6.7,
+        "min": 6.7,
+        "max": 6.7,
+        "q1": 6.7,
+        "q3": 6.7,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          6.7,
+          6.7,
+          6.7
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 6.7,
+        "sd": 0.0,
+        "median": 6.7,
+        "min": 6.7,
+        "max": 6.7,
+        "q1": 6.7,
+        "q3": 6.7,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          6.7,
+          6.7
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "OSPF-8R matched vs default"
+    },
+    "OSPF-8R-packet_loss_pct": {
+      "group_a": {
+        "n": 3,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67,
+          1.67
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "OSPF-8R matched vs default"
+    },
+    "OSPF-8R-adjacency_time_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 11.4,
+        "sd": 0.0,
+        "median": 11.4,
+        "min": 11.4,
+        "max": 11.4,
+        "q1": 11.4,
+        "q3": 11.4,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          11.4,
+          11.4,
+          11.4
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 11.4,
+        "sd": 0.0,
+        "median": 11.4,
+        "min": 11.4,
+        "max": 11.4,
+        "q1": 11.4,
+        "q3": 11.4,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          11.4,
+          11.4
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "OSPF-8R matched vs default"
+    },
+    "OSPF-12R-t_init_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 46.93,
+        "sd": 4.41,
+        "median": 44.8,
+        "min": 44.0,
+        "max": 52.0,
+        "q1": 44.4,
+        "q3": 48.4,
+        "iqr": 4.0,
+        "deterministic": false,
+        "values": [
+          52.0,
+          44.0,
+          44.8
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 44.2,
+        "sd": 0.42,
+        "median": 44.2,
+        "min": 43.9,
+        "max": 44.5,
+        "q1": 44.05,
+        "q3": 44.35,
+        "iqr": 0.3,
+        "deterministic": false,
+        "values": [
+          44.5,
+          43.9
+        ]
+      },
+      "delta_mean": 2.73,
+      "delta_median": 0.6,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": 1.067,
+      "p": 0.39511,
+      "mannwhitney_u": 5.0,
+      "p_mannwhitney": 0.4,
+      "diff_mean": 2.73,
+      "se": 2.561,
+      "ci95_low": -8.01,
+      "ci95_high": 13.48,
+      "comparison": "OSPF-12R matched vs default"
+    },
+    "OSPF-12R-failover_recovery_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 6.83,
+        "sd": 0.23,
+        "median": 6.7,
+        "min": 6.7,
+        "max": 7.1,
+        "q1": 6.7,
+        "q3": 6.9,
+        "iqr": 0.2,
+        "deterministic": false,
+        "values": [
+          7.1,
+          6.7,
+          6.7
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 6.7,
+        "sd": 0.0,
+        "median": 6.7,
+        "min": 6.7,
+        "max": 6.7,
+        "q1": 6.7,
+        "q3": 6.7,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          6.7,
+          6.7
+        ]
+      },
+      "delta_mean": 0.13,
+      "delta_median": 0.0,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": 1.0,
+      "p": 0.42265,
+      "mannwhitney_u": 4.0,
+      "p_mannwhitney": 0.68309,
+      "diff_mean": 0.13,
+      "se": 0.133,
+      "ci95_low": -0.44,
+      "ci95_high": 0.71,
+      "comparison": "OSPF-12R matched vs default"
+    },
+    "OSPF-12R-packet_loss_pct": {
+      "group_a": {
+        "n": 3,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67,
+          1.67
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "OSPF-12R matched vs default"
+    },
+    "OSPF-12R-adjacency_time_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 11.4,
+        "sd": 0.0,
+        "median": 11.4,
+        "min": 11.4,
+        "max": 11.4,
+        "q1": 11.4,
+        "q3": 11.4,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          11.4,
+          11.4,
+          11.4
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 11.4,
+        "sd": 0.0,
+        "median": 11.4,
+        "min": 11.4,
+        "max": 11.4,
+        "q1": 11.4,
+        "q3": 11.4,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          11.4,
+          11.4
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "OSPF-12R matched vs default"
+    },
+    "OSPF-16R-t_init_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 43.23,
+        "sd": 4.67,
+        "median": 41.0,
+        "min": 40.1,
+        "max": 48.6,
+        "q1": 40.55,
+        "q3": 44.8,
+        "iqr": 4.25,
+        "deterministic": false,
+        "values": [
+          48.6,
+          40.1,
+          41.0
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 46.0,
+        "sd": 0.28,
+        "median": 46.0,
+        "min": 45.8,
+        "max": 46.2,
+        "q1": 45.9,
+        "q3": 46.1,
+        "iqr": 0.2,
+        "deterministic": false,
+        "values": [
+          46.2,
+          45.8
+        ]
+      },
+      "delta_mean": -2.77,
+      "delta_median": -5.0,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -1.023,
+      "p": 0.41273,
+      "mannwhitney_u": 2.0,
+      "p_mannwhitney": 0.8,
+      "diff_mean": -2.77,
+      "se": 2.703,
+      "ci95_low": -14.28,
+      "ci95_high": 8.74,
+      "comparison": "OSPF-16R matched vs default"
+    },
+    "OSPF-16R-failover_recovery_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 6.97,
+        "sd": 0.23,
+        "median": 7.1,
+        "min": 6.7,
+        "max": 7.1,
+        "q1": 6.9,
+        "q3": 7.1,
+        "iqr": 0.2,
+        "deterministic": false,
+        "values": [
+          7.1,
+          6.7,
+          7.1
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 7.1,
+        "sd": 0.0,
+        "median": 7.1,
+        "min": 7.1,
+        "max": 7.1,
+        "q1": 7.1,
+        "q3": 7.1,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          7.1,
+          7.1
+        ]
+      },
+      "delta_mean": -0.13,
+      "delta_median": 0.0,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": -1.0,
+      "p": 0.42265,
+      "mannwhitney_u": 2.0,
+      "p_mannwhitney": 0.68309,
+      "diff_mean": -0.13,
+      "se": 0.133,
+      "ci95_low": -0.71,
+      "ci95_high": 0.44,
+      "comparison": "OSPF-16R matched vs default"
+    },
+    "OSPF-16R-packet_loss_pct": {
+      "group_a": {
+        "n": 3,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67,
+          1.67
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 1.67,
+        "sd": 0.0,
+        "median": 1.67,
+        "min": 1.67,
+        "max": 1.67,
+        "q1": 1.67,
+        "q3": 1.67,
+        "iqr": 0.0,
+        "deterministic": true,
+        "values": [
+          1.67,
+          1.67
+        ]
+      },
+      "delta_mean": 0.0,
+      "delta_median": 0.0,
+      "deterministic": true,
+      "test": "deskriptif (varians nol / n < 2)",
+      "comparison": "OSPF-16R matched vs default"
+    },
+    "OSPF-16R-adjacency_time_s": {
+      "group_a": {
+        "n": 3,
+        "mean": 12.97,
+        "sd": 0.06,
+        "median": 13.0,
+        "min": 12.9,
+        "max": 13.0,
+        "q1": 12.95,
+        "q3": 13.0,
+        "iqr": 0.05,
+        "deterministic": false,
+        "values": [
+          12.9,
+          13.0,
+          13.0
+        ]
+      },
+      "group_b": {
+        "n": 2,
+        "mean": 12.25,
+        "sd": 1.06,
+        "median": 12.25,
+        "min": 11.5,
+        "max": 13.0,
+        "q1": 11.88,
+        "q3": 12.62,
+        "iqr": 0.75,
+        "deterministic": false,
+        "values": [
+          13.0,
+          11.5
+        ]
+      },
+      "delta_mean": 0.72,
+      "delta_median": 0.75,
+      "deterministic": false,
+      "test": "Welch t-test + Mann-Whitney U",
+      "t": 0.955,
+      "p": 0.51428,
+      "mannwhitney_u": 4.0,
+      "p_mannwhitney": 0.74689,
+      "diff_mean": 0.72,
+      "se": 0.751,
+      "ci95_low": -8.73,
+      "ci95_high": 10.17,
+      "comparison": "OSPF-16R matched vs default"
+    }
+  }
+}

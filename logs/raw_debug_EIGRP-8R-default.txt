@@ -1,0 +1,8 @@
+### cell=EIGRP-8R-default proto=EIGRP scale=8 mode=default recovery=0.6 marks={"up":"2026-12-12T19:31:36.032Z","armed":"2026-12-12T19:32:06.040Z","down":"2026-12-12T19:32:07.547Z","reply":"2026-12-12T19:32:08.158Z"}
+R1|45000|*Mar 01, 00:00:45.000: DUAL: Send update about 10.8.1.0/30.  Reason: metric chg
+R1|45000|*Mar 01, 00:00:45.000: RT: NET-RED 172.17.8.0/24
+R2|45000|*Mar 01, 00:00:45.000: %DUAL-5-NBRCHANGE: IP-EIGRP 100: Neighbor 10.8.1.1 (Serial0/0/0) is down: interface down
+R2|45000|*Mar 01, 00:00:45.000: DUAL: Send update about 10.8.1.0/30.  Reason: metric chg
+R2|45000|*Mar 01, 00:00:45.000: RT: NET-RED 10.8.1.0/30
+R3|45000|*Mar 01, 00:00:45.000: DUAL: Send update about 10.8.1.0/30.  Reason: metric chg
+R3|45000|*Mar 01, 00:00:45.000: RT: NET-RED 10.8.1.0/30

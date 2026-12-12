@@ -1,0 +1,17 @@
+seq,cell,protocol,scale_routers,timer_mode,reps,run_order_base,pkt
+1,OSPF-4R-default,OSPF,4,default,2,1,OSPF_4R.pkt
+2,EIGRP-16R-default,EIGRP,16,default,2,3,EIGRP_16R.pkt
+3,OSPF-8R-matched,OSPF,8,matched,3,5,OSPF_8R_matched.pkt
+4,EIGRP-8R-default,EIGRP,8,default,2,8,EIGRP_8R.pkt
+5,EIGRP-12R-default,EIGRP,12,default,2,10,EIGRP_12R.pkt
+6,EIGRP-12R-matched,EIGRP,12,matched,3,12,EIGRP_12R_matched.pkt
+7,OSPF-12R-matched,OSPF,12,matched,3,15,OSPF_12R_matched.pkt
+8,EIGRP-4R-matched,EIGRP,4,matched,3,18,EIGRP_4R_matched.pkt
+9,OSPF-4R-matched,OSPF,4,matched,3,21,OSPF_4R_matched.pkt
+10,OSPF-8R-default,OSPF,8,default,2,24,OSPF_8R.pkt
+11,OSPF-12R-default,OSPF,12,default,2,26,OSPF_12R.pkt
+12,EIGRP-8R-matched,EIGRP,8,matched,3,28,EIGRP_8R_matched.pkt
+13,EIGRP-16R-matched,EIGRP,16,matched,3,31,EIGRP_16R_matched.pkt
+14,EIGRP-4R-default,EIGRP,4,default,2,34,EIGRP_4R.pkt
+15,OSPF-16R-matched,OSPF,16,matched,3,36,OSPF_16R_matched.pkt
+16,OSPF-16R-default,OSPF,16,default,2,39,OSPF_16R.pkt

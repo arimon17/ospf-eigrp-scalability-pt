@@ -1,0 +1,9 @@
+### cell=OSPF-8R-matched proto=OSPF scale=8 mode=matched recovery=0.6 marks={"up":"2026-12-12T19:33:38.897Z","armed":"2026-12-12T19:34:08.913Z","down":"2026-12-12T19:34:10.409Z","reply":"2026-12-12T19:34:11.015Z"}
+R1|89000|*Mar 01, 00:01:29.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial0/0/0, changed state to down
+R1|89000|*Mar 01, 00:01:29.011: 00:01:29: %OSPF-5-ADJCHG: Process 1, Nbr 10.8.0.2 on Serial0/0/0 from FULL to DOWN, Neighbor Down
+R1|94000|*Mar 01, 00:01:34.011: RT: NET-RED 172.17.8.0/24
+R2|89000|*Mar 01, 00:01:29.011: %LINEPROTO-5-UPDOWN: Line protocol on Interface Serial0/0/0, changed state to down
+R2|89000|*Mar 01, 00:01:29.011: 00:01:29: %OSPF-5-ADJCHG: Process 1, Nbr 10.8.0.1 on Serial0/0/0 from FULL to DOWN, Neighbor Down
+R2|94000|*Mar 01, 00:01:34.011: RT: NET-RED 172.16.8.0/24
+R3|69000|00:01:09: %OSPF-5-ADJCHG: Process 1, Nbr 10.8.0.7 on Serial0/1/0 from LOADING to FULL, Loading Done
+R3|94000|*Mar 01, 00:01:34.011: RT: NET-RED 172.16.8.0/24
