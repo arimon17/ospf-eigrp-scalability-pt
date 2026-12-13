@@ -1,6 +1,6 @@
 # Ringkasan Statistik Revisi Fase A
 
-- Dibuat: 2026-12-12T19:39:55.658051+00:00
+- Dibuat: 2026-12-13T09:07:44.375475+00:00
 - Trial valid: 40
 - Skala: 4R, 8R, 12R, 16R
 - Kondisi timer: default, matched

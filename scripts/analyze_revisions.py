@@ -294,14 +294,18 @@ def make_figures(summary, rows):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    plt.rcParams.update({"font.size": 9, "axes.grid": True, "grid.alpha": 0.3,
-                         "figure.dpi": 300, "savefig.dpi": 300})
+    # Ukuran dirancang untuk lebar kolom JTIK (8,4 cm = 3,3 in) agar teks tetap
+    # terbaca saat dicetak: figure 3,5 in dengan font 7 pt -> skala 0,94.
+    plt.rcParams.update({"font.size": 7, "axes.grid": True, "grid.alpha": 0.3,
+                         "axes.titlesize": 7.5, "axes.labelsize": 7,
+                         "xtick.labelsize": 6.5, "ytick.labelsize": 6.5,
+                         "legend.fontsize": 6, "figure.dpi": 300, "savefig.dpi": 300})
     scales = summary["scales"]
     colors = {"OSPF": "#c0392b", "EIGRP": "#1f618d"}
     hatches = {"default": "", "matched": "//"}
 
     # 1. timer comparison: konvergensi awal + failover, default vs matched
-    fig, axes = plt.subplots(1, 2, figsize=(9, 3.6))
+    fig, axes = plt.subplots(2, 1, figsize=(3.5, 3.9))
     for ax, metric, title in zip(axes, ("t_init_s", "failover_recovery_s"),
                                  ("(a) Waktu konvergensi awal", "(b) Waktu pemulihan link failure")):
         x = np.arange(len(scales))
@@ -320,16 +324,16 @@ def make_figures(summary, rows):
                    color=colors[proto], hatch=hatches[mode], edgecolor="black", linewidth=0.4,
                    label=f"{proto} {'default' if mode == 'default' else 'matched'}", alpha=0.9)
         ax.set_xticks(x, [f"{n}R" for n in scales])
-        ax.set_title(title)
         ax.set_ylabel("detik")
-    axes[0].legend(fontsize=6.5, ncol=2)
-    fig.suptitle("Efek timer vs algoritma routing (seed 42, Stream ICMP 200 paket)", fontsize=10)
+        ax.title.set_text("(b) Waktu pemulihan link failure" if "pemulihan" in title else "(a) Waktu konvergensi awal")
+    axes[1].legend(fontsize=5.6, ncol=2, loc="upper left")
+    axes[0].set_title("(a) Waktu instalasi rute (konvergensi awal)")
     fig.tight_layout()
     fig.savefig(FIG / "fig_timer_comparison.png", bbox_inches="tight")
     plt.close(fig)
 
     # 2. packet loss resolusi tinggi
-    fig, ax = plt.subplots(figsize=(7.2, 3.4))
+    fig, ax = plt.subplots(figsize=(3.5, 2.6))
     x = np.arange(len(scales))
     w = 0.2
     for i, (proto, mode) in enumerate([("OSPF", "default"), ("OSPF", "matched"),
@@ -344,18 +348,18 @@ def make_figures(summary, rows):
                       label=f"{proto} {'default' if mode == 'default' else 'matched'}")
         for b, v in zip(bars, vals):
             if v:
-                ax.annotate(f"{v:.2f}%", (b.get_x() + b.get_width() / 2, v), ha="center",
-                            va="bottom", fontsize=6, rotation=90)
+                ax.annotate(f"{v:.2f}", (b.get_x() + b.get_width() / 2, v), ha="center",
+                            va="bottom", fontsize=5, rotation=90)
     ax.set_xticks(x, [f"{n}R" for n in scales])
     ax.set_ylabel("packet loss (%)")
-    ax.set_title("Packet loss resolusi tinggi (n = 200 paket per stream, anotasi 2 desimal)")
-    ax.legend(fontsize=7)
+    ax.set_title("Packet loss per sel (stream 60 paket, anotasi 2 desimal)")
+    ax.legend(fontsize=5.4, ncol=2, loc="upper center")
     fig.tight_layout()
     fig.savefig(FIG / "fig_packet_loss_highres.png", bbox_inches="tight")
     plt.close(fig)
 
     # 3. distribusi RTT pra vs pasca
-    fig, ax = plt.subplots(figsize=(7.6, 3.5))
+    fig, ax = plt.subplots(figsize=(3.5, 2.6))
     labels, pre, post = [], [], []
     for proto in ("OSPF", "EIGRP"):
         for n in scales:
@@ -366,7 +370,7 @@ def make_figures(summary, rows):
                 mp, mq = d["metrics"]["rtt_pre_ms"], d["metrics"]["rtt_post_ms"]
                 if not mp or not mq:
                     continue
-                labels.append(f"{proto}\n{n}R\n{'def' if mode == 'default' else 'match'}")
+                labels.append(f"{n}R" if (proto == "OSPF" and mode == "default") else "")
                 pre.append((mp["mean"], mp["sd"]))
                 post.append((mq["mean"], mq["sd"]))
     if labels:
@@ -375,10 +379,10 @@ def make_figures(summary, rows):
                label="pra-gangguan", color="#7fb3d5", edgecolor="black", linewidth=0.4)
         ax.bar(x + 0.2, [p[0] for p in post], 0.4, yerr=[p[1] for p in post], capsize=2,
                label="pasca-failover", color="#e59866", edgecolor="black", linewidth=0.4)
-        ax.set_xticks(x, labels, fontsize=6)
+        ax.set_xticks(x, labels, fontsize=4.4)
         ax.set_ylabel("RTT (ms)")
-        ax.legend(fontsize=7)
-    ax.set_title("Distribusi RTT pra- dan pasca-gangguan (ARP warm-up, 10 paket pertamа pasca-pulih)")
+        ax.legend(fontsize=6, loc="upper left")
+    ax.set_title("RTT pra- dan pasca-gangguan (10 paket, ARP warm-up)")
     fig.tight_layout()
     fig.savefig(FIG / "fig_rtt_analysis.png", bbox_inches="tight")
     plt.close(fig)
@@ -400,7 +404,7 @@ def make_timeline(path, plt):
             continue
         group[(r["protocol"], r["scale_routers"], r["timer_mode"])].setdefault(r["event_kind"], []).append(
             float(r["ms_from_link_down"]))
-    fig, ax = plt.subplots(figsize=(8, 0.6 * len(group) + 1.6))
+    fig, ax = plt.subplots(figsize=(3.5, 2.4))
     for i, (k, ev) in enumerate(sorted(group.items())):
         for j, kind in enumerate(kinds):
             if kind not in ev:
@@ -408,12 +412,12 @@ def make_timeline(path, plt):
             ax.barh(i, max(np.median(ev[kind]), 0.1), left=0, height=0.28,
                     color=plt.cm.viridis(j / (len(kinds) - 1)), alpha=0.85)
             ax.plot(np.median(ev[kind]), i, "|", color="black", markersize=8)
-            ax.annotate(f"{np.median(ev[kind]):.0f} ms", (np.median(ev[kind]), i + 0.18),
-                        fontsize=5.5, ha="center")
+            ax.annotate(f"{np.median(ev[kind]):.0f}", (np.median(ev[kind]), i + 0.20),
+                        fontsize=5, ha="center")
     ax.set_yticks(range(len(group)),
-                  [f"{p}-{n}R-{m}" for (p, n, m) in sorted(group)], fontsize=7)
-    ax.set_xlabel("milidetik sejak antarmuka utama down (stempel waktu debug PT)")
-    ax.set_title("Kronologi debug log: deteksi → SPF/DUAL → pembaruan RIB → paket pertama pulih")
+                  [f"{p}-{n}R-{m}" for (p, n, m) in sorted(group)], fontsize=5.4)
+    ax.set_xlabel("ms sejak carrier-down (stempel waktu debug)")
+    ax.set_title("Kronologi: deteksi → SPF/DUAL → RIB → paket pulih")
     fig.tight_layout()
     fig.savefig(FIG / "fig_debug_timeline.png", bbox_inches="tight")
     plt.close(fig)
